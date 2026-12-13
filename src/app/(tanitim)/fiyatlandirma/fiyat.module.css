@@ -1,0 +1,13 @@
+.duzen { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 4rem; align-items: start; }
+.sorular { margin: 0 0 2rem; }
+.sorular > div { padding: 1.1rem 0; border-top: 1px solid var(--cizgi); }
+.sorular dt { font-weight: 700; font-size: 1.1rem; }
+.sorular dd { margin: 0.2rem 0 0; color: var(--soluk); max-width: 34em; }
+
+.dahil { background: var(--lila); border-radius: 16px; padding: 2rem; }
+.dahil h2 { margin: 0 0 1rem; font-size: 1.35rem; font-weight: 750; }
+.dahil ul { list-style: none; margin: 0 0 1.5rem; padding: 0; }
+.dahil li { position: relative; padding: 0.35rem 0 0.35rem 1.6rem; }
+.dahil li::before { content: ""; position: absolute; left: 0.15rem; top: 0.85em; width: 0.6rem; height: 0.35rem; border-left: 2px solid var(--mor); border-bottom: 2px solid var(--mor); transform: rotate(-45deg); }
+
+@media (max-width: 860px) { .duzen { grid-template-columns: 1fr; gap: 2.5rem; } }

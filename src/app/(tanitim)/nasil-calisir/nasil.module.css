@@ -1,0 +1,46 @@
+/* Nasıl çalışır: dikey zaman çizelgesi (gerçek bir sıra), durum şeridi ve doğrulama ekranı örneği. */
+.adimlar { list-style: none; margin: 0; padding: 0; counter-reset: adim; }
+.adim {
+  counter-increment: adim; position: relative;
+  display: grid; grid-template-columns: 15rem minmax(0, 1fr) minmax(0, 0.8fr); gap: 0.5rem 2.5rem;
+  padding: 1.75rem 0 1.75rem 4rem; border-top: 1px solid var(--cizgi);
+}
+.adim::before {
+  content: counter(adim); position: absolute; left: 0; top: 1.6rem;
+  width: 2.5rem; height: 2.5rem; border-radius: 50%; display: grid; place-items: center;
+  background: var(--mor); color: #fff; font-weight: 700;
+}
+/* numaraları birbirine bağlayan dikey çizgi */
+.adim:not(:last-child)::after { content: ""; position: absolute; left: 1.2rem; top: 4.4rem; bottom: -1.6rem; width: 2px; background: var(--cizgi); }
+.adimBas h2 { margin: 0; font-size: 1.35rem; font-weight: 750; }
+.kim { margin: 0.15rem 0 0; color: var(--mor-koyu); font-size: 0.95rem; font-weight: 600; }
+.adim > p { margin: 0; color: var(--soluk); }
+.adim > .sonuc { color: var(--murekkep); font-weight: 600; padding-left: 1rem; border-left: 3px solid var(--mor); align-self: start; }
+
+.lilaMetin { margin-top: -0.75rem; margin-bottom: 2rem; color: var(--soluk); max-width: 40em; }
+.durumlar { list-style: none; margin-top: 0; margin-bottom: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.5rem; }
+.durumlar li { position: relative; background: #fff; padding: 1rem 1.25rem; border-radius: 10px; box-shadow: 0 0 0 1px var(--cizgi); }
+.durumlar li:last-child { background: var(--mor); box-shadow: none; }
+.durumlar strong { display: block; font-size: 1rem; }
+.durumlar span { display: block; color: var(--soluk); font-size: 0.9rem; }
+.durumlar li:last-child strong { color: #fff; }
+.durumlar li:last-child span { color: #e6defb; }
+
+.dogrulama { padding-top: 5rem; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 4rem; align-items: center; }
+.dogrulama p { color: var(--soluk); max-width: 34em; margin: 0 0 1rem; }
+.telefon { margin: 0 auto; width: min(19rem, 100%); padding: 0.9rem; border-radius: 2.2rem; background: var(--murekkep); box-shadow: 0 30px 60px -28px rgba(36, 20, 70, 0.6); }
+.ekran { background: #fff; border-radius: 1.5rem; padding: 1.5rem 1.25rem 1.25rem; }
+.dogrulandi { margin: 0 0 1rem; display: flex; align-items: center; gap: 0.5rem; font-weight: 700; color: var(--onay); }
+.dogrulandi span { width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; background: #e3f5ec; }
+.ekran dl { margin: 0; }
+.ekran dl > div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-top: 1px solid var(--cizgi); font-size: 0.92rem; }
+.ekran dt { color: var(--soluk); }
+.ekran dd { margin: 0; font-weight: 600; text-align: right; }
+.pdf { display: block; margin-top: 1rem; text-align: center; padding: 0.7rem; border-radius: 999px; background: var(--mor); color: #fff; font-weight: 600; font-size: 0.95rem; }
+
+@media (max-width: 960px) {
+  .adim { grid-template-columns: 1fr; padding-left: 3.5rem; }
+  .adim > .sonuc { margin-top: 0.5rem; }
+  .durumlar { grid-template-columns: 1fr; }
+  .dogrulama { grid-template-columns: 1fr; gap: 2.5rem; }
+}

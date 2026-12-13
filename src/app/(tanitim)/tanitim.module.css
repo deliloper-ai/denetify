@@ -1,0 +1,91 @@
+/* Tanıtım sitesinin ortak düzeni: renkler, üst çubuk, alt bilgi, düğmeler ve iç sayfa kalıpları. */
+.kok {
+  --murekkep: #241446;
+  --mor: #6b3fd4;
+  --mor-koyu: #4b25a8;
+  --lila: #f3effd;
+  --cizgi: #ddd3f6;
+  --soluk: #5f5480;
+  --onay: #12805a;
+  --genislik: 1152px;
+  min-height: 100vh;
+  background: #fff;
+  color: var(--murekkep);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.kok :focus-visible { outline: 3px solid var(--mor); outline-offset: 3px; border-radius: 6px; }
+.kok h1, .kok h2, .kok h3 { color: var(--murekkep); letter-spacing: -0.02em; }
+
+.atla { position: absolute; left: -9999px; top: 0.5rem; z-index: 10; background: var(--mor); color: #fff; padding: 0.5rem 1rem; border-radius: 999px; }
+.atla:focus { left: 0.5rem; }
+
+/* Üst çubuk */
+.ust { max-width: calc(var(--genislik) + 3rem); margin: 0 auto; padding: 1.25rem 1.5rem; display: flex; align-items: center; gap: 2rem; }
+.marka { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.45rem; letter-spacing: -0.03em; color: var(--murekkep); text-decoration: none; }
+.isaret { width: 2rem; height: 2rem; border-radius: 0.55rem; background: var(--mor); display: grid; place-items: center; flex: none; }
+.isaret svg { width: 72%; fill: none; stroke: #fff; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+.menu { display: flex; gap: 1.75rem; margin-right: auto; }
+.menu a { color: var(--soluk); text-decoration: none; font-weight: 500; }
+.menu a:hover { color: var(--mor-koyu); }
+.ustSag { display: flex; align-items: center; gap: 0.75rem; }
+.mobilMenu { display: none; position: relative; }
+.mobilMenu summary { list-style: none; cursor: pointer; width: 2.6rem; height: 2.6rem; border-radius: 999px; display: grid; place-items: center; box-shadow: inset 0 0 0 1.5px var(--cizgi); }
+.mobilMenu summary::-webkit-details-marker { display: none; }
+.mobilMenu summary svg { width: 1.3rem; stroke: var(--murekkep); stroke-width: 2; stroke-linecap: round; fill: none; }
+.mobilMenu nav { position: absolute; right: 0; top: calc(100% + 0.5rem); z-index: 20; min-width: 13rem; background: #fff; border-radius: 12px; padding: 0.5rem; box-shadow: 0 0 0 1px var(--cizgi), 0 20px 40px -20px rgba(75, 37, 168, 0.4); display: grid; }
+.mobilMenu nav a { padding: 0.65rem 0.9rem; border-radius: 8px; color: var(--murekkep); text-decoration: none; font-weight: 500; }
+.mobilMenu nav a:hover { background: var(--lila); }
+
+/* Düğmeler */
+.dugme, .dugmeIkincil, .dugmeBeyaz {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+  padding: 0.8rem 1.4rem; border-radius: 999px; font-weight: 600; text-decoration: none; border: 0; cursor: pointer; font: inherit; font-weight: 600;
+  transition: background-color 0.15s, color 0.15s;
+}
+.dugme { background: var(--mor); color: #fff; }
+.dugme:hover { background: var(--mor-koyu); }
+.dugme:disabled { opacity: 0.6; cursor: progress; }
+.dugmeIkincil { padding: 0.55rem 1.1rem; color: var(--mor-koyu); background: transparent; box-shadow: inset 0 0 0 1.5px var(--cizgi); white-space: nowrap; }
+.dugmeIkincil:hover { background: var(--lila); }
+.dugmeBeyaz { background: #fff; color: var(--mor-koyu); }
+.dugmeBeyaz:hover { background: var(--lila); }
+.baglanti { color: var(--mor-koyu); font-weight: 600; text-underline-offset: 4px; }
+
+/* İç sayfa başlığı */
+.baslik { max-width: calc(var(--genislik) + 3rem); margin: 0 auto; padding: 3rem 1.5rem 3.5rem; }
+.baslik h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); line-height: 1.04; font-weight: 800; letter-spacing: -0.04em; margin: 0 0 1.25rem; max-width: 16em; }
+.baslik p { margin: 0; max-width: 38em; color: var(--soluk); font-size: 1.15rem; }
+
+.bolum { max-width: calc(var(--genislik) + 3rem); margin: 0 auto; padding: 0 1.5rem 5rem; }
+.bolumLila { background: var(--lila); padding: 4.5rem max(1.5rem, calc((100% - var(--genislik)) / 2)); }
+.bolumBaslik { font-size: clamp(1.7rem, 3vw, 2.3rem); line-height: 1.12; font-weight: 750; margin-top: 0; margin-bottom: 1.5rem; }
+
+/* Çağrı bandı */
+.cagri { background: var(--mor); color: #fff; padding: 4.5rem 1.5rem; text-align: center; }
+.cagri h2 { color: #fff; margin: 0 0 0.75rem; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 750; }
+.cagri p { margin: 0 auto 2rem; max-width: 36em; color: #e6defb; }
+.cagriEylem { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+.cagri .baglanti { color: #fff; }
+
+/* Alt bilgi */
+.alt { border-top: 1px solid var(--cizgi); }
+.altIc { max-width: calc(var(--genislik) + 3rem); margin: 0 auto; padding: 3rem 1.5rem 1.5rem; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+.altMarka p { margin: 0.75rem 0 0; color: var(--soluk); max-width: 22em; font-size: 0.95rem; }
+.altMenu, .altIletisim { display: grid; align-content: start; gap: 0.5rem; font-style: normal; font-size: 0.95rem; }
+.altMenu a, .altIletisim a { color: var(--soluk); text-decoration: none; }
+.altMenu a:hover, .altIletisim a:hover { color: var(--mor-koyu); text-decoration: underline; }
+.altIletisim span { color: var(--soluk); }
+.telif { max-width: calc(var(--genislik) + 3rem); margin: 0 auto; padding: 1rem 1.5rem 2rem; color: var(--soluk); font-size: 0.85rem; }
+.telif a { color: var(--mor-koyu); }
+
+@media (max-width: 860px) {
+  .menu { display: none; }
+  .ust { justify-content: space-between; }
+  .mobilMenu { display: block; }
+  .altIc { grid-template-columns: 1fr 1fr; }
+  .altMarka { grid-column: 1 / -1; }
+}
+@media (max-width: 420px) {
+  .ustSag > .dugmeIkincil { display: none; }
+}

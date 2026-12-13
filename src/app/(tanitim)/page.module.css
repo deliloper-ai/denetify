@@ -1,44 +1,4 @@
 /* Denetify tanıtım sayfası. Mor + beyaz; tek "gösteriş" öğesi rapor kâğıdı ve mührü. */
-.sayfa {
-  --murekkep: #241446;
-  --mor: #6b3fd4;
-  --mor-koyu: #4b25a8;
-  --lila: #f3effd;
-  --cizgi: #ddd3f6;
-  --soluk: #5f5480;
-  --onay: #12805a;
-  min-height: 100vh;
-  background: #fff;
-  color: var(--murekkep);
-  font-size: 1.0625rem;
-  line-height: 1.6;
-}
-.sayfa :focus-visible { outline: 3px solid var(--mor); outline-offset: 3px; border-radius: 6px; }
-.sayfa h1, .sayfa h2, .sayfa h3 { color: var(--murekkep); letter-spacing: -0.02em; }
-
-/* Üst çubuk */
-.ust {
-  max-width: 1200px; margin: 0 auto; padding: 1.25rem 1.5rem;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.marka { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 700; font-size: 1.45rem; letter-spacing: -0.03em; color: var(--murekkep); text-decoration: none; }
-.isaret { width: 2rem; height: 2rem; border-radius: 0.55rem; background: var(--mor); display: grid; place-items: center; }
-.isaret svg { width: 72%; fill: none; stroke: #fff; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
-
-/* Düğmeler */
-.dugme, .dugmeIkincil, .dugmeBeyaz {
-  display: inline-flex; align-items: center; justify-content: center;
-  padding: 0.8rem 1.4rem; border-radius: 999px; font-weight: 600; text-decoration: none;
-  transition: background-color 0.15s, color 0.15s;
-}
-.dugme { background: var(--mor); color: #fff; }
-.dugme:hover { background: var(--mor-koyu); }
-.dugmeIkincil { padding: 0.55rem 1.1rem; color: var(--mor-koyu); box-shadow: inset 0 0 0 1.5px var(--cizgi); }
-.dugmeIkincil:hover { background: var(--lila); }
-.dugmeBeyaz { background: #fff; color: var(--mor-koyu); }
-.dugmeBeyaz:hover { background: var(--lila); }
-.baglanti { color: var(--mor-koyu); font-weight: 600; text-underline-offset: 4px; }
-
 /* Giriş bölümü: solda büyük başlık, sağda rapor kâğıdı */
 .giris {
   max-width: 1200px; margin: 0 auto; padding: 3.5rem 1.5rem 5.5rem;
@@ -110,13 +70,7 @@
 .moduller dl > div { padding: 1.25rem 0; border-top: 1px solid var(--cizgi); }
 .moduller dt { font-weight: 700; font-size: 1.1rem; margin-bottom: 0.25rem; }
 .moduller dd { margin: 0; color: var(--soluk); max-width: 34em; }
-
-/* Çağrı bandı */
-.cagri { background: var(--mor); color: #fff; padding: 4.5rem 1.5rem; text-align: center; }
-.cagri h2 { color: #fff; margin: 0 0 0.75rem; font-size: clamp(1.9rem, 3.4vw, 2.6rem); font-weight: 750; }
-.cagri p { margin: 0 auto 2rem; max-width: 36em; color: #e6defb; }
-
-.alt { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; color: var(--soluk); font-size: 0.9rem; }
+.tumu { max-width: 1152px; margin: 1.5rem auto 0; }
 
 @media (max-width: 960px) {
   .giris { grid-template-columns: 1fr; gap: 3.5rem; padding-top: 2rem; }

@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Bricolage_Grotesque } from "next/font/google";
 import { qrSvg } from "@/lib/qr-svg";
 import s from "./page.module.css";
-
-const yazi = Bricolage_Grotesque({ subsets: ["latin", "latin-ext"], display: "swap" });
+import t from "./tanitim.module.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Denetify | Muayene kuruluşları için periyodik kontrol yazılımı" },
@@ -17,7 +15,7 @@ const ADIMLAR = [
   ["Saha", "Muayeneci raporu tablette doldurur. İnternet yoksa çevrimdışı devam eder."],
   ["Onay", "Rapor önce muayeneciden, ardından onaylayıcıdan geçer."],
   ["Teslim", "PDF rapor müşteriye e-postayla gider. Karekod, herkese açık doğrulama sayfasını açar."],
-  ["Hatırlatma", "Sonraki kontrol tarihi yaklaşınca hem firmaya hem size haber verilir."],
+  ["Hatırlatma", "Sonraki kontrol tarihi yaklaşınca panelde hatırlatılırsınız; müşteriniz tarihi portalda görür."],
 ] as const;
 
 const MODULLER = [
@@ -34,18 +32,7 @@ const MODULLER = [
 export default function Tanitim() {
   const qr = qrSvg("Denetify M.26.00042").replace('fill="#000000"', 'fill="#241446"');
   return (
-    <div className={`${s.sayfa} ${yazi.className}`}>
-      <header className={s.ust}>
-        <Link href="/" className={s.marka} aria-label="Denetify ana sayfa">
-          <span className={s.isaret} aria-hidden="true">
-            <svg viewBox="0 0 100 100"><path d="M27 52l14 14 32-33" /></svg>
-          </span>
-          denetify
-        </Link>
-        <Link href="/login" className={s.dugmeIkincil}>Panele giriş</Link>
-      </header>
-
-      <main>
+    <>
         <section className={s.giris}>
           <div className={s.girisMetin}>
             <h1>Muayene raporu sahada yazılır, müşteride doğrulanır.</h1>
@@ -54,8 +41,8 @@ export default function Tanitim() {
               Onaylanan rapor PDF olarak müşteriye gider; üzerindeki karekodu okutan herkes raporun gerçek olduğunu görür.
             </p>
             <div className={s.eylemler}>
-              <Link href="/login" className={s.dugme}>Panele giriş yap</Link>
-              <a href="#akis" className={s.baglanti}>Nasıl çalıştığını gör</a>
+              <Link href="/login" className={t.dugme}>Panele giriş yap</Link>
+              <Link href="/nasil-calisir" className={t.baglanti}>Nasıl çalıştığını gör</Link>
             </div>
           </div>
 
@@ -114,19 +101,17 @@ export default function Tanitim() {
               </div>
             ))}
           </dl>
+          <p className={s.tumu}><Link href="/ozellikler" className={t.baglanti}>Bütün özellikleri gör</Link></p>
         </section>
 
-        <section className={s.cagri}>
+        <section className={t.cagri}>
           <h2>Kuruluşunuzun paneline girin</h2>
-          <p>Hesabınız varsa e-posta adresinizle giriş yapın. Hesabınız yoksa kuruluşunuzun yöneticisinden davet isteyin.</p>
-          <Link href="/login" className={s.dugmeBeyaz}>Panele giriş yap</Link>
+          <p>Hesabınız varsa e-posta adresinizle giriş yapın. Kuruluşunuz için Denetify&apos;ı denemek istiyorsanız demo isteyin.</p>
+          <div className={t.cagriEylem}>
+            <Link href="/login" className={t.dugmeBeyaz}>Panele giriş yap</Link>
+            <Link href="/iletisim" className={t.baglanti}>Demo iste</Link>
+          </div>
         </section>
-      </main>
-
-      <footer className={s.alt}>
-        <span>© 2026 Denetify</span>
-        <span>Muayene kuruluşları için periyodik kontrol yazılımı</span>
-      </footer>
-    </div>
+    </>
   );
 }

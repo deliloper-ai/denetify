@@ -12,7 +12,8 @@ export function slugFromHost(host: string | null): string | null {
   if (hostname === root || hostname === "127.0.0.1") return null;
   if (hostname.endsWith("." + root)) {
     const sub = hostname.slice(0, -(root.length + 1));
-    return sub.split(".").pop() ?? null;
+    const slug = sub.split(".").pop() ?? null;
+    return slug === "www" ? null : slug; // www.alanadi.com kök alan adıyla aynı
   }
   return null;
 }

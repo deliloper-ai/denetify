@@ -89,7 +89,7 @@ export async function ikiAdimKurulum(b: { temp_token?: unknown }): Promise<Yanit
   await db.update(schema.users).set({ totpSecret: gizli }).where(eq(schema.users.id, o.user.id));
   const [e] = await db.select({ email: schema.userEmails.email }).from(schema.userEmails)
     .where(and(eq(schema.userEmails.userId, o.user.id), eq(schema.userEmails.isPrimary, true))).limit(1);
-  return Y(200, { success: true, data: { qr_svg: qrSvg(otpauthAdresi(e?.email || o.user.name, "DUZLEM", gizli)), manual_key: gizli.replace(/(.{4})/g, "$1 ").trim() } });
+  return Y(200, { success: true, data: { qr_svg: qrSvg(otpauthAdresi(e?.email || o.user.name, "Denetify", gizli)), manual_key: gizli.replace(/(.{4})/g, "$1 ").trim() } });
 }
 
 /** POST /api/auth/2fa/setup/verify — kurulumu onayla ve giriş yap */

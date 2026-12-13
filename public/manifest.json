@@ -1,6 +1,6 @@
 {
     "id": "/offline-report",
-    "name": "DÜZLEM Çevrimdışı Rapor",
+    "name": "Denetify Çevrimdışı Rapor",
     "short_name": "Çevrimdışı",
     "description": "Sahada internet olmasa bile periyodik kontrol raporlarını doldur. Her şey telefonda saklanır, bağlantı gelince otomatik gönderilir.",
     "lang": "tr",

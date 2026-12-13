@@ -125,7 +125,7 @@ ${fi.adres ? `<br>${e(fi.adres)}\n` : ""}${iletisim ? `<br>${iletisim}\n` : ""}<
 
 /** Ayarlar ekranındaki "Önizle": orijinaldeki örnek veriler */
 export function ornekVeri(firma: EpostaVeri["firma"], bugun: string): EpostaVeri {
-  const u = "https://ornek.duzlem.io";
+  const u = "https://ornek.denetify.com";
   return {
     firma, isEmriNo: "IE.26.00001", tarih: bugun, musteri: "ÖRNEK FİRMA A.Ş.", sube: "", yetkili: "Yetkili", ozetUrl: `${u}/ozet`, portalUrl: `${u}/portal`,
     raporlar: [

@@ -1,4 +1,4 @@
-# Kontrolix (kod adı)
+# Denetify
 
 Periyodik kontrol ve muayene kuruluşları için çok kiracılı yönetim platformu:
 teklif → iş emri → rapor → onay → müşteri portalı.

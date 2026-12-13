@@ -69,8 +69,8 @@ export function WorkOrderForm({ init, saveAs, companies, products, staff, initia
     const k = isgKisayol;
     if (!k || isgUyarildi.current) return;
     isgUyarildi.current = true;
-    if (!k.company && k.companyTitle) toast.warning("Firma eşleşmedi", { description: `Sözleşmedeki firma DÜZLEM'de bulunamadı: "${k.companyTitle}". Lütfen Firma adımında seçin veya yeni firma ekleyin.`, duration: 8000 });
-    if (!k.personnel && k.personnelName) toast.warning("Personel eşleşmedi", { description: `Sözleşmedeki personel DÜZLEM'de bulunamadı: "${k.personnelName}". İş emrini kaydetmek için personeli sisteme eklemeniz gerekir.`, duration: 8000 });
+    if (!k.company && k.companyTitle) toast.warning("Firma eşleşmedi", { description: `Sözleşmedeki firma Denetify'da bulunamadı: "${k.companyTitle}". Lütfen Firma adımında seçin veya yeni firma ekleyin.`, duration: 8000 });
+    if (!k.personnel && k.personnelName) toast.warning("Personel eşleşmedi", { description: `Sözleşmedeki personel Denetify'da bulunamadı: "${k.personnelName}". İş emrini kaydetmek için personeli sisteme eklemeniz gerekir.`, duration: 8000 });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   // Orijinal loadProducts: kısayolda eşleşen ürün yoksa bir kez bilgi verip tüm aktif ürünleri listeler
   const isgUrun = useMemo(() => (isgKisayol?.productIds.length ? products.filter((p) => isgKisayol.productIds.includes(p.id)) : products), [isgKisayol, products]);

@@ -40,7 +40,7 @@ export default async function Page({ params }: PageProps<"/vehicles/scan/[token]
             );
           })}
         </div>
-        <div className="text-center text-xs text-gray-500 pt-4 dark:text-gray-400">DUZLEM</div>
+        <div className="text-center text-xs text-gray-500 pt-4 dark:text-gray-400">Denetify</div>
       </div>
     </div>
   );

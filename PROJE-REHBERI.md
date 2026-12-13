@@ -1,4 +1,4 @@
-# DÜZLEM — Proje Rehberi (tanıtım + kurulum)
+# Denetify — Proje Rehberi (tanıtım + kurulum)
 
 > Bu belge projeyi ilk kez açan kişi ve **Cursor / yapay zekâ asistanı** için yazıldı.
 > Kurulumun kısa hâli: [KURULUM.md](KURULUM.md). Değişikliklerin gerekçeleri: [docs/degisiklik-notlari/](docs/degisiklik-notlari/).
@@ -7,23 +7,23 @@
 
 ## 1. Proje nedir?
 
-**DÜZLEM**, periyodik kontrol ve muayene kuruluşları için bir yönetim sistemidir. Örneğin topraklama, kaldırma ekipmanı, basınçlı kap ve elektrik tesisatı muayenesi yapan mühendislik firmaları kullanır. İşin tamamını tek yerde yürütür:
+**Denetify**, periyodik kontrol ve muayene kuruluşları için bir yönetim sistemidir. Örneğin topraklama, kaldırma ekipmanı, basınçlı kap ve elektrik tesisatı muayenesi yapan mühendislik firmaları kullanır. İşin tamamını tek yerde yürütür:
 
 ```
 Teklif → İş emri → Saha muayenesi (rapor doldurma) → Muayeneci / onaylayıcı onayı → PDF rapor
        → Müşteriye e-posta → QR kodla herkese açık doğrulama → Sonraki muayene hatırlatması
 ```
 
-Bu depo, canlıdaki DÜZLEM'in (**fc.duzlem.io** paneli ve **duzlem.io** tanıtım sitesi) **PostgreSQL + Next.js ile birebir yeniden yazımıdır.**
-- "Birebir" adreslerin, menülerin, ekranların, modal pencerelerin, alanların, renklerin ve akışların orijinalle aynı olması demektir.
+Panel, canlıdaki DÜZLEM panelinin (fc.duzlem.io) **PostgreSQL + Next.js ile birebir yeniden yazımı** olarak başladı; ürünün adı artık **Denetify** (13.12.2026).
+- Panelde "birebir" adreslerin, menülerin, ekranların, modal pencerelerin, alanların ve akışların orijinalle aynı olması demektir. Marka (ad, logo, renk) ve tanıtım sayfası Denetify'a aittir; orijinalin markası ve tanıtım sitesi kullanılmaz.
 - Her ekran orijinaliyle karşılaştırılarak ölçüldü: görünür öğeler ve konumları, HTML satırları.
 - Orijinal sunucunun kaynak kodu elimizde yoktu. Davranışlar canlı sistemden gözlemlenerek kuruldu.
 
 | Adres | Ne açılır |
 |---|---|
-| `http://localhost:3000/` | duzlem.io tanıtım sitesinin yerel aynası (ön yüz) |
+| `http://localhost:3000/` | Denetify tanıtım sayfası (`src/app/page.tsx`) |
 | `http://localhost:3000/login` | Panel girişi |
-| `http://localhost:3000/admin/...` | Yönetim paneli (fc.duzlem.io karşılığı) |
+| `http://localhost:3000/admin/...` | Yönetim paneli |
 | `http://localhost:3000/r/{token}` | Raporun herkese açık doğrulama sayfası (QR'ın açtığı sayfa) |
 | `http://localhost:3000/offline-report` | Çevrimdışı (internetsiz) rapor doldurma uygulaması |
 
@@ -137,23 +137,21 @@ Toplam yaklaşık 130 sayfa ve 145 API ucu (`src/app/api/**/route.ts`) var.
 
 ```
 src/
-  proxy.ts                  Oturum çerezi kontrolü + tanıtım sitesi yönlendirmesi
+  proxy.ts                  Oturum çerezi kontrolü
   app/
     (auth)/login            Giriş
     (app)/admin/...         Panel ekranları
     api/...                 Panelin ve orijinal betiklerin çağırdığı API uçları
     r/[token]/              Herkese açık rapor doğrulama sayfası + PDF indirme
     offline-report/         Çevrimdışı rapor uygulaması (tek sayfa)
-    front-sayfa/[...yol]/   Tanıtım sitesi aynası (+ /dogrula canlandırması)
   lib/                      İş kuralları, sorgular, PDF/e-posta/Excel, kimlik (lib/auth)
   components/               Ekran bileşenleri; vanilla modüllerde sablon.ts + betik.js
   db/schema/                Drizzle tabloları
   db/veri/                  Sabit veriler (yardım makaleleri vb.)
 drizzle/                    SQL göçleri (0000–0012)
 public/js, public/build/    Orijinalden alınan betikler, CSS, paketler (DÜZENLENMEZ)
-front-ayna/sayfalar/        duzlem.io sayfalarının indirilmiş HTML'leri
-scripts/                    Tohum (seed) betikleri, ayna indirici
-demo-veri/                  Demo veritabanı yedeği (duzlem-demo.dump)
+scripts/                    Tohum (seed) betikleri
+demo-veri/                  Demo veritabanı yedeği (denetify-demo.dump)
 storage/                    Yüklenen dosyalar ve üretilen PDF'ler
 docs/                       Mimari, modül envanteri, değişiklik notları
 ```
@@ -202,11 +200,10 @@ cp .env.example .env.local
 | `AUTH_SECRET` | hayır (üretimde ✅) | Uzun rastgele değer |
 | `PDF_CHROME_PATH` | Chrome standart yerde değilse | Ör. `/usr/bin/chromium` |
 | `STORAGE_DIR` | hayır | Dosya klasörü (varsayılan `./storage`) |
-| `FRONT_ANALYTICS` | hayır | `1` → tanıtım sitesinde Google etiketleri açılır |
 
 ### 6.3 Yol A — Demo verileriyle kurulum (önerilen)
 
-`demo-veri/duzlem-demo.dump`, geliştirmede kullanılan veritabanının tam kopyasıdır:
+`demo-veri/denetify-demo.dump`, geliştirmede kullanılan veritabanının tam kopyasıdır:
 - Örnek firma, iş emri ve farklı durumlarda 5 rapor.
 - Rapor taslağı, cihaz, 2 teklif, işlem geçmişi.
 - 242 izin, 3 rol, 251 yardım makalesi.
@@ -215,7 +212,7 @@ Ekli dosyalar `storage/1/` klasöründe gelir.
 
 ```bash
 createdb kontrolix_dev
-pg_restore --no-owner --no-acl -d kontrolix_dev demo-veri/duzlem-demo.dump
+pg_restore --no-owner --no-acl -d kontrolix_dev demo-veri/denetify-demo.dump
 npm install
 npm run dev
 ```
@@ -250,7 +247,7 @@ Giriş: `.env.local` dosyasındaki `SEED_ADMIN_EMAIL` / `SEED_ADMIN_PASSWORD`.
 
 Aşağıdakilerin hepsi çalışıyorsa kurulum tamamdır:
 
-- [ ] `http://localhost:3000/` → duzlem.io tanıtım sitesi açılıyor
+- [ ] `http://localhost:3000/` → Denetify tanıtım sayfası açılıyor
 - [ ] `/login` ile giriş yapılıyor, `/dashboard` açılıyor
 - [ ] `/admin/reports` → 5 rapor listeleniyor (M.26.00001–5)
 - [ ] `/admin/reports/5` → onaylı raporun PDF önizlemesi görünüyor (**Chrome gerekir**)
@@ -283,16 +280,15 @@ npm run start            # varsayılan port 3000
 | `npm run db:generate` | `src/db/schema` değişince yeni göç üretir → `drizzle/` |
 | `npm run db:migrate` | Göçleri uygular |
 | `npx tsx scripts/seed-orijinal-ornek.ts` | Örnek verileri sıfırlar. ⚠️ Kiracının iş verilerini siler. |
-| `pg_restore --clean --if-exists --no-owner --no-acl -d kontrolix_dev demo-veri/duzlem-demo.dump` | Demo veritabanına geri döner |
-| `python3 -I scripts/front-ayna.py` | Tanıtım sitesi aynasını duzlem.io'dan yeniden indirir |
+| `pg_restore --clean --if-exists --no-owner --no-acl -d kontrolix_dev demo-veri/denetify-demo.dump` | Demo veritabanına geri döner |
 
 ---
 
 ## 8. Cursor / yapay zekâ ile çalışırken kurallar
 
-1. **Birebirlik esastır.** Bir ekranı "daha iyi" yapmak için orijinalden farklılaştırmayın: adres, metin, sınıf, renk ve akış aynı kalmalı. Hata düzeltmeleri bunun dışında.
+1. **Panelde birebirlik esastır** (marka hariç: ad, logo ve renkler Denetify'ın). Bir ekranı "daha iyi" yapmak için orijinalden farklılaştırmayın: adres, metin, sınıf, renk ve akış aynı kalmalı. Hata düzeltmeleri bunun dışında.
 2. **Next.js 16:** kod yazmadan önce `node_modules/next/dist/docs/` altındaki ilgili rehberi okuyun (`AGENTS.md`).
-3. **Orijinal dosyalara dokunmayın:** `public/js/**`, `public/build/assets/**`, `front-ayna/sayfalar/**`, `src/components/**/sablon.ts`.
+3. **Orijinal dosyalara dokunmayın:** `public/js/**`, `public/build/assets/**`, `src/components/**/sablon.ts`.
 4. **Gizli bilgiler** (`.env.local`, şifreler, token'lar) asla commit'lenmez. Dosyaları tek tek ekleyin; `git add .` kullanmayın.
 5. **Her anlamlı değişiklik** için `docs/degisiklik-notlari/YYYY-AA-GG_SSDD_konu.md` notu yazılır. Şablon: Sebep, Yapılanlar, Sonuç, Alternatifler, Riskler / geri alma.
 6. **Commit mesajları Türkçe:** `<tür>(<alan>): başlık`, ardından Neden / Ne değişti / Etki ve test bölümleri. `<tür>` şunlardan biri: ozellik, duzeltme, iyilestirme, yeniden-duzenleme, dokuman, ayar.
@@ -305,11 +301,9 @@ npm run start            # varsayılan port 3000
 | Konu | Durum |
 |---|---|
 | Excel canlı hesap | Rapor formunda Excel'e bağlı hücreler canlı hesaplanmaz ("Manuel" görünür); PDF'teki hesap çalışır. Excel modeli derleyicisi yok (`/api/reports/{id}/excel-model` → `{model:null}`). |
-| `/demo` formu | "Beni arayın" gönderiminin sonuç ekranı yok. Orijinale gönderim gerçek talep oluşturacağı için ölçülmedi. |
 | Firma portalı | Ekranlar tamam (bkz. bölüm 4, "Firma yetkilisi (portal) ekranları"). Fark: orijinal portal oturumunu sekme başına `?portal=…` ile tutar; burada çerezle tutulur, aynı tarayıcıdaki tüm sekmeleri etkiler. Ayrı denemek için `http://demo.localhost:3000` gibi başka bir yerel adres kullanın (çerezler ayrıdır). |
 | Portal itiraz / teklif onay düğmeleri | Orijinal örnekte yalnız "uygun" rapor ve "onaylanmış" teklif vardı; "İtiraz Et" düğmesi, "İtirazlarım" listesi ve "Teklifi Onayla/Reddet" düğmeleri orijinal stil ve betiklerle tahmini yerleşimle yapıldı. |
 | `npm run typecheck` | Hata çıkmamalı. Yalnız `.next/types/validator.ts` içinde "Cannot find module …/page.js" türü hatalar görürseniz bunlar silinmiş eski sayfaların `.next` kalıntısıdır: `.next` klasörünü silip `npm run dev` ile yeniden başlatın. |
-| Ölçüm etiketleri | Tanıtım sitesinde Google Ads / Tag Manager ve Cloudflare etiketleri yerelde çıkarılır (`FRONT_ANALYTICS=1` ile açılır). |
 
 ---
 
@@ -323,7 +317,6 @@ npm run start            # varsayılan port 3000
 | `pg_restore` "already exists" hataları | Veritabanı boş değil: `dropdb kontrolix_dev && createdb kontrolix_dev` sonra tekrar yükleyin |
 | Giriş olmuyor | Yol A'da demo şifresini, Yol B'de `.env.local` içindeki `SEED_ADMIN_*` değerlerini kullanın. Adres `localhost:3000` olmalı (kiracı `DEFAULT_TENANT` ile çözülür). |
 | PDF oluşmuyor / "spawn … ENOENT" | Chrome yok ya da yolu farklı: Chrome'u kurun veya `PDF_CHROME_PATH` verin |
-| Ana sayfa "Ön yüz aynası bulunamadı" | `front-ayna/sayfalar/` eksik → `python3 -I scripts/front-ayna.py` |
 | Port 3000 dolu | `npm run dev -- -p 3001` |
 | Sayfa stilleri bozuk / eski | `.next` klasörünü silip `npm run dev` ile yeniden başlatın |
 | Rapor formu "boş" geliyor | Tarayıcı konsoluna bakın; `public/js/pages/reports-form.js` yükleniyor olmalı (200). Uygulama içinden forma tekrar girince sayfa bilerek bir kez tam yenilenir. |

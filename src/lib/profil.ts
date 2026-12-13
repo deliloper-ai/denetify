@@ -89,7 +89,7 @@ export async function ikiAdimKur(k: K, eposta: string): Promise<Sonuc> {
   if (u.totpEnabled) return hata(422, "İki adımlı doğrulama zaten açık.");
   const gizli = yeniGizli();
   await db.update(schema.users).set({ totpSecret: gizli }).where(eq(schema.users.id, u.id));
-  const url = otpauthAdresi(eposta || u.name, "DUZLEM", gizli);
+  const url = otpauthAdresi(eposta || u.name, "Denetify", gizli);
   const svg = await QRCode.toString(url, { type: "svg", margin: 0, errorCorrectionLevel: "M" });
   return ok({ data: { otpauth_url: url, qr_svg: svg } });
 }

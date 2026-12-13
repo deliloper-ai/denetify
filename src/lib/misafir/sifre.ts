@@ -78,7 +78,7 @@ export async function unuttumGonder(f: FormData) {
       .where(and(eq(schema.userEmails.tenantId, tenant.id), eq(schema.userEmails.email, email), isNull(schema.users.deletedAt))).limit(1);
     if (row && row.user.isActive) {
       const url = `${appUrl((await headers()).get("host"))}/auth/reset-password/${jetonUret(row.user.id, tenant.id, row.user.passwordHash)}?email=${encodeURIComponent(email)}`;
-      await sendMail({ to: [email], subject: "Şifre Sıfırlama | DUZLEM", html:
+      await sendMail({ to: [email], subject: "Şifre Sıfırlama | Denetify", html:
         `<p>Merhaba ${esc(row.user.name)},</p><p>Hesabınız için şifre sıfırlama isteği aldık. Yeni şifrenizi belirlemek için aşağıdaki bağlantıyı kullanın:</p><p><a href="${esc(url)}">Şifremi Sıfırla</a></p><p>Bu bağlantı 60 dakika geçerlidir. Bu isteği siz yapmadıysanız bu e-postayı dikkate almayın.</p>` });
       await audit({ tenantId: tenant.id, entityType: "user", entityId: row.user.id, action: "password_reset_requested", actorType: "system" });
     }

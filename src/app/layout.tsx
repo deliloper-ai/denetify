@@ -5,7 +5,7 @@ import "./globals.css";
 
 
 export const metadata: Metadata = {
-  title: { default: "DÜZLEM", template: "%s | DUZLEM" },
+  title: { default: "Denetify", template: "%s | Denetify" },
   description: "Periyodik kontrol ve muayene yönetim platformu",
   // Orijinal panel sayfalarındaki simge bağlantısı
   icons: { icon: [{ url: "/icons/favicon-64.png", type: "image/png", sizes: "64x64" }] },

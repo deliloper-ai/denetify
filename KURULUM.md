@@ -1,8 +1,8 @@
-# DÜZLEM — Kurulum Rehberi
+# Denetify — Kurulum Rehberi
 
-Bu paket DÜZLEM'in PostgreSQL üzerinde yeniden yazılmış hâlidir:
-- `http://localhost:3000/` adresinde duzlem.io tanıtım sitesinin yerel aynası açılır.
-- `http://localhost:3000/admin` adresinde yönetim paneli (fc.duzlem.io'nun birebir karşılığı) açılır.
+Denetify, muayene kuruluşları için periyodik kontrol yazılımıdır (PostgreSQL + Next.js):
+- `http://localhost:3000/` adresinde Denetify tanıtım sayfası açılır.
+- `http://localhost:3000/admin` adresinde yönetim paneli açılır.
 
 ## 1. Gerekenler
 
@@ -20,7 +20,7 @@ brew services start postgresql@17
 
 ## 2A. Hızlı kurulum — demo verileriyle (önerilen)
 
-Paketteki `demo-veri/duzlem-demo.dump` dosyası, geliştirme sırasında kullanılan veritabanının tam kopyasıdır. İçeriği:
+Paketteki `demo-veri/denetify-demo.dump` dosyası, geliştirme sırasında kullanılan veritabanının tam kopyasıdır. İçeriği:
 - Kiracı, firma, iş emri ve 5 rapor (taslak, dolduruluyor, onaylı vb.)
 - Rapor taslağı, cihaz ve 2 teklif
 - 242 yetki, 3 rol, 251 yardım makalesi, işlem geçmişi
@@ -32,7 +32,7 @@ Zip'i açtığınız klasörde:
 ```bash
 cp .env.example .env.local        # DATABASE_URL satırını kendi kullanıcı adınızla düzeltin (aşağıdaki tabloya bakın)
 createdb kontrolix_dev
-pg_restore --no-owner --no-acl -d kontrolix_dev demo-veri/duzlem-demo.dump
+pg_restore --no-owner --no-acl -d kontrolix_dev demo-veri/denetify-demo.dump
 npm install
 npm run dev
 ```
@@ -83,7 +83,7 @@ npm run db:seed                          # kiracı, roller, 242 yetki, yönetici
 npx tsx scripts/sync-permissions.ts      # yetki adlarını/gruplarını eşitler
 npm run db:seed:yardim                   # 251 yardım makalesi
 npx tsx scripts/seed-demo-templates.ts   # örnek rapor taslakları
-npx tsx scripts/seed-orijinal-ornek.ts   # fc.duzlem.io'daki örnek veriler (firma, iş emri, 5 rapor, cihaz…)
+npx tsx scripts/seed-orijinal-ornek.ts   # örnek veriler (firma, iş emri, 5 rapor, cihaz…)
 
 # 5) Çalıştır
 npm run dev
@@ -116,7 +116,6 @@ npm run start        # http://localhost:3000
 | `npm run lint` | ESLint |
 | `npm run db:generate` | `src/db/schema` değişince yeni göç (migration) üretir |
 | `npx tsx scripts/seed-orijinal-ornek.ts` | Örnek verileri sıfırlar. **Kiracının iş verilerini siler**; yönetici hesabı korunur. |
-| `python3 -I scripts/front-ayna.py` | Tanıtım sitesi aynasını duzlem.io'dan yeniden indirir (`front-ayna/sayfalar/`) |
 
 ## 6. Klasör yapısı
 
@@ -129,8 +128,7 @@ npm run start        # http://localhost:3000
 | `src/db/` | Drizzle şeması ve sabit veriler |
 | `drizzle/` | Veritabanı göçleri |
 | `public/js`, `public/build/assets` | Orijinalden alınan betikler ve paketler |
-| `front-ayna/` | duzlem.io tanıtım sitesinin indirilmiş sayfaları |
-| `scripts/` | Tohum (seed) ve ayna betikleri |
+| `scripts/` | Tohum (seed) betikleri |
 | `demo-veri/` | Demo veritabanı yedeği (`pg_restore` ile yüklenir) |
 | `docs/degisiklik-notlari/` | Her değişikliğin nedeni ve ayrıntısı |
 | `storage/` | Yüklenen dosyalar ve üretilen PDF'ler (demo dosyaları `storage/1/` içinde gelir) |
@@ -138,9 +136,7 @@ npm run start        # http://localhost:3000
 ## 7. Bilinen eksikler
 
 - **Excel canlı hesap:** rapor formunda Excel'e bağlı hücreler canlı hesaplanmaz ("Manuel" görünür). PDF'teki hesap çalışır.
-- **`/demo`:** tanıtım sitesindeki "Beni arayın" formunun gönderim sonrası ekranı yok. Orijinale gönderim gerçek bir talep oluşturacağı için ölçülmedi.
 - **Firma portalı oturumu:** "Portala Giriş Yap" orijinalde yalnız açılan sekmeyi etkiler (`?portal=…`); burada çerezle tutulduğu için aynı tarayıcıdaki tüm sekmeler firma yetkilisine geçer. "Kendi Hesabıma Dön" ile geri dönülür. İki hesabı yan yana denemek için ikinciyi `http://demo.localhost:3000` adresinden açın.
-- **Analiz kodları:** tanıtım sitesinde Google Ads / Tag Manager kodları yerelde kapalıdır. Açmak için `.env.local` dosyasına `FRONT_ANALYTICS=1` ekleyin.
 
 ## 8. Sorun giderme
 
@@ -151,7 +147,6 @@ npm run start        # http://localhost:3000
 | `ECONNREFUSED 5432` | PostgreSQL çalışmıyor: `brew services start postgresql@17` |
 | Giriş yapılamıyor | Önce `npm run db:seed` çalışmış mı bakın; e-posta/şifre `.env.local` ile aynı olmalı |
 | Port 3000 dolu | `npm run dev -- -p 3001` |
-| Ana sayfa "Ön yüz aynası bulunamadı" | `front-ayna/sayfalar/` eksik: `python3 -I scripts/front-ayna.py` |
 
 ## 9. Güvenlik notu
 
@@ -163,7 +158,7 @@ Paket şunları **içermez**:
 
 Bunlar kurulumda yeniden oluşur.
 
-`demo-veri/duzlem-demo.dump` yalnız örnek veri içerir:
+`demo-veri/denetify-demo.dump` yalnız örnek veri içerir:
 - Oturum kayıtları silindi, 2FA kapatıldı.
 - Hesap şifreleri yukarıdaki demo şifresine çevrildi.
 - İşlem geçmişindeki IP adresleri yerel ya da belge örneği adreslerdir.

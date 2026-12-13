@@ -34,7 +34,7 @@ export function labelsHtml(rows: Row[], qrs: string[]) {
     return `<div class="card l"><div class="in"><div class="co">${esc(up(r.company))}<span> · ${esc(up(r.city || ""))}</span></div>
 <div class="pr">${esc(r.product)}</div>${res ? `<span class="chip" style="background:${res[1]};color:${res[2]}">${res[0]}</span>` : ""}
 <table class="kv">${kv("RAPOR NO", r.no, true)}${kv("PERSONEL", r.staff ?? "-")}${kv("KONTROL", r.inspectionAt ? formatDate(r.inspectionAt) : "-")}${kv("SONRAKI", r.next ? formatDate(r.next) : "-")}</table></div>
-<div class="qr"><img src="${qrs[i]}" alt=""><div>KAREKODU OKUTARAK DOĞRULAYIN</div></div><div class="ft">DUZLEM</div></div>`;
+<div class="qr"><img src="${qrs[i]}" alt=""><div>KAREKODU OKUTARAK DOĞRULAYIN</div></div><div class="ft">Denetify</div></div>`;
   }).join("");
   return `<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><title>Etiketler</title><style>${CSS}
 .card.l { width: 64.4mm; }

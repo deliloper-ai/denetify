@@ -374,7 +374,7 @@ export async function icalAkis(token: string) {
   const v = await takvimVeri(u, gunEkle(bugun, -90), gunEkle(bugun, 180), null, false);
   const esc = (s: string) => s.replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\n/g, "\\n");
   const dt = (s: string) => yerelDate(s.slice(0, 19).replace("T", " ")).toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
-  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//DUZLEM//Takvim//TR", "CALSCALE:GREGORIAN", "X-WR-CALNAME:DÜZLEM"];
+  const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Denetify//Takvim//TR", "CALSCALE:GREGORIAN", "X-WR-CALNAME:Denetify"];
   for (const e of v.etkinlikler as { id: number; baslik: string; not: string | null; bas: string; bit: string | null; tum_gun: boolean; ornek_tarih: string | null }[]) {
     L.push("BEGIN:VEVENT", `UID:etkinlik-${e.id}-${e.ornek_tarih ?? ""}@duzlem`);
     if (e.tum_gun) L.push(`DTSTART;VALUE=DATE:${e.bas.slice(0, 10).replace(/-/g, "")}`); else L.push(`DTSTART:${dt(e.bas)}`, `DTEND:${dt(e.bit ?? e.bas)}`);

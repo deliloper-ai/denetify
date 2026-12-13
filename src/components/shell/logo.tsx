@@ -1,5 +1,5 @@
-/** DÜZLEM logosu — orijinal /duzlem_logo_450.png (koyu temada beyaz) */
+/** Denetify logosu — /denetify-logo.svg (koyu temada beyaz) */
 export function Logo({ className }: { className?: string }) {
   // eslint-disable-next-line @next/next/no-img-element
-  return <img src="/duzlem_logo_450.png" width="450" height="87" alt="DÜZLEM" className={className ?? "dark:brightness-0 dark:invert"} />;
+  return <img src="/denetify-logo.svg" width="450" height="87" alt="Denetify" className={className ?? "dark:brightness-0 dark:invert"} />;
 }

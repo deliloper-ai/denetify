@@ -1,18 +1,17 @@
 ---
-description: DÜZLEM projesinin temel kuralları ve rehberi
+description: Denetify projesinin temel kuralları ve rehberi
 alwaysApply: true
 ---
 
-# DÜZLEM — Cursor kuralları
+# Denetify — Cursor kuralları
 
 Çalışmaya başlamadan önce **PROJE-REHBERI.md** dosyasını oku: projenin tanıtımı, mimarisi, kurulumu ve bilinen eksikleri orada.
 
-- **Birebirlik:** bu proje canlı DÜZLEM'in (fc.duzlem.io + duzlem.io) birebir yeniden yazımıdır. Adres, menü, metin, CSS sınıfı, renk ve akışlar orijinalle aynı kalmalı. Ekranları "iyileştirmek" için farklılaştırma.
+- **Birebirlik:** panel, canlı DÜZLEM panelinin (fc.duzlem.io) birebir yeniden yazımıdır; marka (ad, logo, renk) ve tanıtım sayfası Denetify'ındır. Adres, menü, metin, CSS sınıfı, renk ve akışlar orijinalle aynı kalmalı. Ekranları "iyileştirmek" için farklılaştırma.
 - **Next.js 16:** kod yazmadan önce `node_modules/next/dist/docs/` altındaki ilgili rehberi oku. Middleware'in adı `src/proxy.ts`; route handler `params` değeri bir Promise.
 - **Dokunulmayacak orijinal dosyalar:**
   - `public/js/**`
   - `public/build/assets/**`
-  - `front-ayna/sayfalar/**`
   - `src/components/**/sablon.ts`
 
   Davranış değişikliği sarmalayıcı bileşende veya API'de yapılır.

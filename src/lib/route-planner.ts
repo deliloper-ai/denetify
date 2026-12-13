@@ -182,7 +182,7 @@ export async function geocode(q: string) {
   if (!geoOnbellek.has(s)) {
     try {
       const url = `https://nominatim.openstreetmap.org/search?${new URLSearchParams({ q: s, format: "json", limit: "1", countrycodes: "tr", "accept-language": "tr" })}`;
-      const r = await fetch(url, { headers: { "User-Agent": "DUZLEM-RotaPlanlayici/1.0" }, signal: AbortSignal.timeout(8000) });
+      const r = await fetch(url, { headers: { "User-Agent": "Denetify-RotaPlanlayici/1.0" }, signal: AbortSignal.timeout(8000) });
       const j = r.ok ? ((await r.json()) as { lat: string; lon: string; display_name: string }[]) : [];
       geoOnbellek.set(s, j[0] ? { lat: Number(j[0].lat), lng: Number(j[0].lon), display_name: j[0].display_name } : null);
     } catch { return hata("Konum servisi yanıt vermedi.", 503); }

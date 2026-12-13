@@ -1,6 +1,6 @@
-# Kontrolix — Mimari ve Yol Haritası
+# Denetify — Mimari ve Yol Haritası
 
-> "Kontrolix" geçici kod adıdır; marka adı, logo ve renkler yapılandırılabilir olacak.
+> Ürün adı **Denetify** (13.12.2026). Eski kod adı "Kontrolix" yalnız paket/veritabanı adlarında kalmış olabilir.
 > Fonksiyonel referans: `docs/analiz/2026-12-10_duzlem-modul-envanteri.md`. Bu belgede akışlar ve
 > özellikler birebir hedeflenir. Başka bir ürünün adı, logosu, pazarlama ve yardım metinleri kopyalanmaz.
 

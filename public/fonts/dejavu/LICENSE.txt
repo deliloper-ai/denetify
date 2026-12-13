@@ -1,0 +1,3 @@
+DejaVu Fonts — https://dejavu-fonts.github.io/
+Bitstream Vera / DejaVu font license: serbestçe kullanılabilir, kopyalanabilir ve dağıtılabilir.
+Dosyalar dompdf'in birlikte dağıttığı DejaVu Sans setidir (orijinal DÜZLEM PDF'lerindeki yazı tipi).

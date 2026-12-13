@@ -1,0 +1,1 @@
+import"./zengin-metin-editor-fBUeLS_o.js";window.dispatchEvent(new Event(`dz-zengin-hazir`));

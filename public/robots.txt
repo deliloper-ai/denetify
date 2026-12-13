@@ -1,0 +1,34 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /arac/
+Disallow: /partials/
+Disallow: /data/
+Disallow: /assets/img/icerik/adaylar/
+Disallow: /assets/img/ornek-rapor/_orijinal/
+
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+Allow: /
+Disallow: /api/
+Disallow: /arac/
+Disallow: /partials/
+Disallow: /data/
+Disallow: /assets/img/icerik/adaylar/
+Disallow: /assets/img/ornek-rapor/_orijinal/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /arac/
+Disallow: /partials/
+Disallow: /data/
+Disallow: /assets/img/icerik/adaylar/
+Disallow: /assets/img/ornek-rapor/_orijinal/
+
+Sitemap: https://duzlem.io/sitemap.xml

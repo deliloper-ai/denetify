@@ -1,0 +1,24 @@
+---
+description: DÜZLEM projesinin temel kuralları ve rehberi
+alwaysApply: true
+---
+
+# DÜZLEM — Cursor kuralları
+
+Çalışmaya başlamadan önce **PROJE-REHBERI.md** dosyasını oku: projenin tanıtımı, mimarisi, kurulumu ve bilinen eksikleri orada.
+
+- **Birebirlik:** bu proje canlı DÜZLEM'in (fc.duzlem.io + duzlem.io) birebir yeniden yazımıdır. Adres, menü, metin, CSS sınıfı, renk ve akışlar orijinalle aynı kalmalı. Ekranları "iyileştirmek" için farklılaştırma.
+- **Next.js 16:** kod yazmadan önce `node_modules/next/dist/docs/` altındaki ilgili rehberi oku. Middleware'in adı `src/proxy.ts`; route handler `params` değeri bir Promise.
+- **Dokunulmayacak orijinal dosyalar:**
+  - `public/js/**`
+  - `public/build/assets/**`
+  - `front-ayna/sayfalar/**`
+  - `src/components/**/sablon.ts`
+
+  Davranış değişikliği sarmalayıcı bileşende veya API'de yapılır.
+- **Yetki:** sayfalarda `requirePerm(...)`, API'de `apiUser(...)` (`src/lib/api-auth.ts`) kullan. Her sorgu `tenantId` ile filtrelenir.
+- **Veritabanı:** şema `src/db/schema/`. Değişince `npm run db:generate`, ardından `npm run db:migrate` çalıştır.
+- **Gizli bilgiler:** `.env.local`, şifreler ve token'lar asla commit'lenmez. Dosyaları tek tek ekle; `git add .` kullanma.
+- **Değişiklik notu:** her anlamlı değişiklik için `docs/degisiklik-notlari/YYYY-AA-GG_SSDD_konu.md` yaz. Başlıklar: Sebep, Yapılanlar, Sonuç, Alternatifler ve kararlar, Riskler / geri alma.
+- **Commit mesajı (Türkçe):** `<tür>(<alan>): başlık` ve ardından Neden / Ne değişti / Etki ve test bölümleri.
+- **Denetim:** `npm run typecheck`. `.next/types/validator.ts` içinde "Cannot find module" hatası çıkarsa bu eski `.next` kalıntısıdır; `.next` silinip dev sunucusu yeniden başlatılır.

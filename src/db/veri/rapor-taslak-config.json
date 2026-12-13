@@ -1,0 +1,75 @@
+{
+ "colors": {
+  "headerLayout": "formal",
+  "primaryBg": "#f2dbdb",
+  "primaryText": "#000000",
+  "titleFontSize": "6",
+  "titleAlign": "left",
+  "subtitleBg": "#f2dbdb",
+  "subtitleText": "#1b1a1a",
+  "subtitleFontSize": "6",
+  "subtitleAlign": "left",
+  "secondaryBg": "#dbe4f0",
+  "secondaryText": "#1b1a1a",
+  "labelFontSize": "5.5",
+  "labelAlign": "left",
+  "answerBg": "#ffffff",
+  "answerText": "#1b1a1a",
+  "answerFontSize": "5.5",
+  "answerAlign": "center",
+  "sideLabelAlign": "left",
+  "sideAnswerAlign": "left",
+  "stackedLabelAlign": "left",
+  "stackedAnswerAlign": "left",
+  "borderColor": "#1b1a1a",
+  "borderWidth": "1",
+  "cellPadding": "1pt 2.5pt",
+  "complianceOkBg": "#e8f5e9",
+  "complianceOkText": "#2e7d32",
+  "complianceFailBg": "#ffebee",
+  "complianceFailText": "#c62828",
+  "compactMode": false
+ },
+ "fonts": {
+  "header": "Calibri",
+  "body": "Calibri"
+ },
+ "success_html": "<p>Yapılan kontroller sonucunda ve mevcut şartlar altında, bir sonraki kontrol tarihine kadar kullanılmasında teknik yönden sakınca yoktur.</p>",
+ "minor_fail_html": "<p>Yapılan kontroller sonucunda ve mevcut şartlar altında,  tespit edilen eksiklikler giderildiği takdirde bir sonraki kontrol tarihine kadar kullanılmasında teknik yönden sakınca yoktur.</p><p><br></p>",
+ "fail_html": "<p>Periyodik kontrol tarihi itibari ile yukarıda teknik özellikleri belirtilen ekipmanın kullanımı uygun değildir.</p>",
+ "success_text": "Yapılan kontroller sonucunda ve mevcut şartlar altında, bir sonraki kontrol tarihine kadar kullanılmasında teknik yönden sakınca yoktur.",
+ "minor_fail_text": "Yapılan kontroller sonucunda ve mevcut şartlar altında, tespit edilen eksiklikler giderildiği takdirde bir sonraki kontrol tarihine kadar kullanılmasında teknik yönden sakınca yoktur.",
+ "fail_text": "Periyodik kontrol tarihi itibari ile yukarıda teknik özellikleri belirtilen ekipmanın kullanımı uygun değildir.",
+ "uygunluk": [
+  {
+   "kod": "uygun",
+   "kisaltma": "U",
+   "etiket": "Uygun",
+   "aktif": true
+  },
+  {
+   "kod": "uygun_degil",
+   "kisaltma": "UD",
+   "etiket": "Uygun Değil",
+   "aktif": true
+  },
+  {
+   "kod": "uygulamasi_yok",
+   "kisaltma": "N",
+   "etiket": "Uygulaması Yok",
+   "aktif": true
+  },
+  {
+   "kod": "gorulemedi",
+   "kisaltma": "G",
+   "etiket": "Görülemedi",
+   "aktif": true
+  },
+  {
+   "kod": "diger",
+   "kisaltma": "D",
+   "etiket": "Diğer",
+   "aktif": true
+  }
+ ]
+}

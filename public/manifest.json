@@ -1,0 +1,63 @@
+{
+    "id": "/offline-report",
+    "name": "DÜZLEM Çevrimdışı Rapor",
+    "short_name": "Çevrimdışı",
+    "description": "Sahada internet olmasa bile periyodik kontrol raporlarını doldur. Her şey telefonda saklanır, bağlantı gelince otomatik gönderilir.",
+    "lang": "tr",
+    "dir": "ltr",
+    "start_url": "/offline-report",
+    "scope": "/",
+    "display": "standalone",
+    "display_override": ["standalone", "minimal-ui", "browser"],
+    "orientation": "portrait-primary",
+    "background_color": "#FBF8FD",
+    "theme_color": "#FBF8FD",
+    "categories": ["business", "productivity", "utilities"],
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/icons/maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "/icons/maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Raporlarım",
+            "short_name": "Raporlar",
+            "description": "Doldurulacak çevrimdışı raporlar",
+            "url": "/offline-report",
+            "icons": [
+                { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }
+            ]
+        },
+        {
+            "name": "Gönderilmeyi Bekleyenler",
+            "short_name": "Bekleyenler",
+            "description": "Tamamlanmış ama henüz gönderilmemiş raporlar",
+            "url": "/offline-report?nav=pending",
+            "icons": [
+                { "src": "/icons/offline-192.png", "sizes": "192x192", "type": "image/png" }
+            ]
+        }
+    ]
+}

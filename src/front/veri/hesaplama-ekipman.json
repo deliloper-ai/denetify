@@ -1,0 +1,721 @@
+{
+ "krenler-koprulu-portal-mobil-kule-doner-kollu-ve-benzeri": {
+  "ad": "Krenler (köprülü, portal, mobil, kule, döner kollu ve benzeri)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 15011, TS EN 14985, TS EN 13852, TS EN 13000+A1, TS EN 12999, TS EN 14439+A2, TS ISO 9927-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "vincler-ve-kaldirma-techizatlari": {
+  "ad": "Vinçler ve kaldırma teçhizatları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 14492-1+A1, TS EN 13157+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "endustriyel-araclar-forklift-transpalet-ve-benzeri": {
+  "ad": "Endüstriyel araçlar (forklift, transpalet ve benzeri)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 3691 serisi, FEM 4.004",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kaldirma-aksesuarlari-ve-tasiyicilar-sapanlar-kiskaclar-vakum-ve": {
+  "ad": "Kaldırma aksesuarları ve taşıyıcılar (sapanlar, kıskaçlar, vakum ve manyetik kaldırıcılar)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 14502-1, TS EN 13414-2+A2, TS EN 1492 serisi, TS EN 818-6+A1, TS EN 13155",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yukseltilebilen-seyyar-is-platformlari": {
+  "ad": "Yükseltilebilen seyyar iş platformları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 280+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "sutunlu-calisma-platformlari": {
+  "ad": "Sütunlu çalışma platformları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1495+A2",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "asili-erisim-donanimlari": {
+  "ad": "Asılı erişim donanımları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1808",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "mobil-erisim-ve-calisma-kuleleri": {
+  "ad": "Mobil erişim ve çalışma kuleleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1004-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kaldirma-tablalari": {
+  "ad": "Kaldırma tablaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1570-1+A1, TS EN 1570-2",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "arac-kaldirma-liftleri": {
+  "ad": "Araç kaldırma liftleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1493",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "insaat-asansorleri": {
+  "ad": "İnşaat asansörleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12159, TS EN 12158-1, TS EN 16719",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yuk-asansorleri": {
+  "ad": "Yük asansörleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 81-31",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "servis-asansorleri": {
+  "ad": "Servis asansörleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 81-3+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kren-asansorleri": {
+  "ad": "Kren asansörleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 81-43",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "egimli-yuk-tasima-tertibatlari": {
+  "ad": "Eğimli yük taşıma tertibatları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12158-2+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "hareket-engelliler-icin-guc-tahrikli-kaldirma-platformlari": {
+  "ad": "Hareket engelliler için güç tahrikli kaldırma platformları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 81-40, TS EN 81-41",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "ruzgar-turbinlerindeki-kaldirma-donanimlari": {
+  "ad": "Rüzgâr türbinlerindeki kaldırma donanımları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 81-44",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yuruyen-merdivenler-ve-yuruyen-yollar": {
+  "ad": "Yürüyen merdivenler ve yürüyen yollar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 115-1, TS EN 115-2",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "surekli-tasima-donanimlari-konveyorler": {
+  "ad": "Sürekli taşıma donanımları (konveyörler)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 618+A1, TS EN 619+A1, TS EN 620",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kablolu-tasima-tesisatlari": {
+  "ad": "Kablolu taşıma tesisatları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1709",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "manipulatorler": {
+  "ad": "Manipülatörler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 14238+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "ucak-yer-destek-donanimlari": {
+  "ad": "Uçak yer destek donanımları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12312 serisi",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yapi-iskeleleri": {
+  "ad": "Yapı iskeleleri",
+  "periyot": "Standartlarda süre yoksa 6 ay",
+  "standartlar": "TS EN 12810-1, TS EN 12810-2, TS EN 12811-1, TS 13662",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 6
+ },
+ "buhar-ve-kizgin-su-kazanlari": {
+  "ad": "Buhar ve kızgın su kazanları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12952 serisi, TS EN 12953, TS 497 serisi",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "isitma-kalorifer-kazanlari": {
+  "ad": "Isıtma (kalorifer) kazanları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 303 serisi, TS 497, TS 430, TS EN 14394+A1, TS EN 12828+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kizgin-yag-kazanlari": {
+  "ad": "Kızgın yağ kazanları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "DIN 4754-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "sivilastirilmis-gaz-tanklari-lpg-ve-benzeri-yer-alti-ve-yer-ustu": {
+  "ad": "Sıvılaştırılmış gaz tankları (LPG ve benzeri, yer altı ve yer üstü)",
+  "periyot": "Yazılı planda verilen sürede (yalnızca muayene); 10 yılın sonunda yeniden değerlendirme",
+  "standartlar": "TS EN 13445-5, TS 1446, TS EN 12817, TS EN 12819",
+  "notlar": [],
+  "ay": null
+ },
+ "basincli-hava-ve-gaz-tanklari-kompresor-tanki-dahil": {
+  "ad": "Basınçlı hava ve gaz tankları (kompresör tankı dâhil)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS 1203 EN 286-1, TS EN 13445-5, TS EN 764-7",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kapali-genlesme-tanklari": {
+  "ad": "Kapalı genleşme tankları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS 10576, TS 1911, TS 11490, TS EN 13831, TS EN 764-7",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "boyler-ve-akumulasyon-tanklari": {
+  "ad": "Boyler ve akümülasyon tankları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS 736, TS EN 12897+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "boyama-makinalari-kazanlari": {
+  "ad": "Boyama makinaları (kazanları)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 11111-1, TS EN ISO 11111-7, TS EN 764-7",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kriyojenik-tanklar": {
+  "ad": "Kriyojenik tanklar",
+  "periyot": "TS EN ISO 21009-2 ve TS EN 14197-3&#039;te belirtilen sürelerde",
+  "standartlar": "TS EN ISO 21009-2, TS EN 14197-3",
+  "notlar": [],
+  "ay": null
+ },
+ "buharli-pisirme-kazanlari": {
+  "ad": "Buharlı pişirme kazanları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS 11673",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "otoklav": {
+  "ad": "Otoklav",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 285+A1, TS EN 13060+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "tehlikeli-sivi-depolama-tanki-atmosferik-bombeli-yatay-dikey": {
+  "ad": "Tehlikeli sıvı depolama tankı (atmosferik; bombeli yatay/dikey silindirik, prizmatik; çelik veya termoplastik)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12285-2, TS 8991, TS 712, TS EN 12573-1, TS EN 12573-2, TS EN 12573-3",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "tehlikeli-sivi-depolama-tanki-atmosferik-dik-silindirik-yer-ustu": {
+  "ad": "Tehlikeli sıvı depolama tankı (atmosferik, dik silindirik, yer üstü, çelik kaynaklı)",
+  "periyot": "Standartlarda süre yoksa 10 yıl",
+  "standartlar": "API 620, API 650, API 653, API 2610",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 120
+ },
+ "elektrik-tesisati-ve-topraklama-tesisati": {
+  "ad": "Elektrik tesisatı ve topraklama tesisatı",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "Topraklama Yönetmeliği, Kuvvetli Akım Tesisleri Yönetmeliği, İç Tesisleri Yönetmeliği, TS EN 60079 serisi, TS HD 60364 serisi",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yildirimdan-korunma-tesisati": {
+  "ad": "Yıldırımdan korunma tesisatı",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 62305 serisi",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "akumulator": {
+  "ad": "Akümülatör",
+  "periyot": "1 yıl",
+  "standartlar": "İmalatçının belirleyeceği şartlar",
+  "notlar": [],
+  "ay": 12
+ },
+ "transformator": {
+  "ad": "Transformatör",
+  "periyot": "1 yıl",
+  "standartlar": "İmalatçının belirleyeceği şartlar",
+  "notlar": [],
+  "ay": 12
+ },
+ "jenerator": {
+  "ad": "Jeneratör",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS ISO 8528 serisi",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "katodik-koruma-tesisati": {
+  "ad": "Katodik koruma tesisatı",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 13509, TS EN 12954, TS EN 13636, TS EN ISO 13174",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yangin-sondurme-otomatik-yagmurlama-gazli-sondurme-mutfak-davlumbaz": {
+  "ad": "Yangın söndürme, otomatik yağmurlama, gazlı söndürme, mutfak davlumbaz söndürme sistemleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "Proje kriterleri ve Binaların Yangından Korunması Hakkında Yönetmelik",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "portatif-yangin-sonduruculer": {
+  "ad": "Portatif yangın söndürücüler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "Binaların Yangından Korunması Hakkında Yönetmelik, TSE ISO/TS 11602-2",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kacis-yolu-basinclandirma-ve-duman-tahliye-sistemleri": {
+  "ad": "Kaçış yolu basınçlandırma ve duman tahliye sistemleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "Binaların Yangından Korunması Hakkında Yönetmelik",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yangin-algilama-ve-uyari-sistemleri": {
+  "ad": "Yangın algılama ve uyarı sistemleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "Proje kriterleri ve TSE CEN/TS 54-14",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "havalandirma-ve-klima-tesisati": {
+  "ad": "Havalandırma ve klima tesisatı",
+  "periyot": "1 yıl",
+  "standartlar": "Projede belirtilen kriterlere uygunluk",
+  "notlar": [],
+  "ay": 12
+ },
+ "mekanik-presler": {
+  "ad": "Mekanik presler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 16092-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "hidrolik-presler": {
+  "ad": "Hidrolik presler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 16092-3",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "pnomatik-presler": {
+  "ad": "Pnömatik presler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 16092-1, TS EN 16092-4",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "hidrolik-abkant-presler": {
+  "ad": "Hidrolik abkant presler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12622+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "giyotin-makaslar": {
+  "ad": "Giyotin makaslar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 13985+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "torna-tezgahlari": {
+  "ad": "Torna tezgâhları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 23125",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "freze-tezgahlari": {
+  "ad": "Freze tezgâhları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 16090-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "isleme-merkezleri": {
+  "ad": "İşleme merkezleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 16090-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "transfer-tipi-ve-ozel-amacli-tezgahlar": {
+  "ad": "Transfer tipi ve özel amaçlı tezgâhlar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 16090-1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "hareketsiz-taslama-makineleri": {
+  "ad": "Hareketsiz taşlama makineleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 16089",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "delme-makinalari": {
+  "ad": "Delme makinaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12717+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "soguk-metal-testereleri": {
+  "ad": "Soğuk metal testereleri",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN ISO 16093",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "agac-isleme-tezgahlari": {
+  "ad": "Ağaç işleme tezgâhları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 847-3",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "serit-testere-agac-isleme": {
+  "ad": "Şerit testere (ağaç işleme)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 1807-2",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "serit-testere-gida-isleme": {
+  "ad": "Şerit testere (gıda işleme)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12268",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "endustriyel-raflar": {
+  "ad": "Endüstriyel raflar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 15635",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "endustriyel-kapilar": {
+  "ad": "Endüstriyel kapılar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 13241+A2, TS EN 12453, TS EN 12604+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "hidrolik-kazicilar-ekskavator": {
+  "ad": "Hidrolik kazıcılar (ekskavatör)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-5+A3",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "kazici-yukleyiciler-beko-loder": {
+  "ad": "Kazıcı yükleyiciler (beko loder)",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-4+A2",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yukleyiciler": {
+  "ad": "Yükleyiciler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-3+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "cekici-dozerler": {
+  "ad": "Çekici dozerler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-2+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "greyderler": {
+  "ad": "Greyderler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-8+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "skreyperler": {
+  "ad": "Skreyperler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-7+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "damperli-kamyonlar": {
+  "ad": "Damperli kamyonlar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-6+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "boru-doseyiciler": {
+  "ad": "Boru döşeyiciler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-9+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "trencerler": {
+  "ad": "Trençerler",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-10+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "toprak-ve-cop-sikistiricilar": {
+  "ad": "Toprak ve çöp sıkıştırıcılar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-11+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "halatli-kazicilar": {
+  "ad": "Halatlı kazıcılar",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 474-12+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "sondaj-makinalari": {
+  "ad": "Sondaj makinaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 16228 serisi",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "yol-duzeltme-makinalari": {
+  "ad": "Yol düzeltme makinaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 500-2+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "zemin-stabilize-makinalari": {
+  "ad": "Zemin stabilize makinaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 500-3+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "zemin-sikistirma-makinalari": {
+  "ad": "Zemin sıkıştırma makinaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 500-4",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "asfaltlama-makinalari": {
+  "ad": "Asfaltlama makinaları",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 500-6+A1",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ },
+ "beton-pompasi": {
+  "ad": "Beton pompası",
+  "periyot": "Standartlarda süre yoksa 1 yıl",
+  "standartlar": "TS EN 12001",
+  "notlar": [
+   "Bu süre, ilgili standartta daha kısa bir süre yoksa geçerlidir."
+  ],
+  "ay": 12
+ }
+}

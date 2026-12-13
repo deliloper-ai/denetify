@@ -1,0 +1,9 @@
+/* Orijinal screens.css: rapor itirazları */
+.itiraz-firma{max-width:8rem}
+.itiraz-gerekce{max-width:12rem}
+@media (min-width:640px){.itiraz-firma{max-width:16rem}}
+@media (min-width:1024px){.itiraz-firma{max-width:11rem}.itiraz-gerekce{max-width:9rem}}
+@media (min-width:1536px){.itiraz-firma{max-width:none}.itiraz-gerekce{max-width:22rem}}
+@media (min-width:640px) and (max-width:1023px){.itiraz-firma{max-width:12rem}}
+.scrollbar-hide{scrollbar-width:none;-ms-overflow-style:none}
+.scrollbar-hide::-webkit-scrollbar{width:0;height:0;display:none}

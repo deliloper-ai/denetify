@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Periyodik Kontrol Tarihi Hesaplama | Düzlem</title>
+<meta name="description" content="Ekipmanı seçin, son kontrol tarihini girin: bir sonraki periyodik kontrolün en geç tarihi. 81 ekipman, EK-III tablolarındaki sürelerle.">
+<link rel="canonical" href="https://duzlem.io/periyodik-kontrol-hesaplama">
+
+<link rel="alternate" hreflang="tr" href="https://duzlem.io/periyodik-kontrol-hesaplama">
+<link rel="alternate" hreflang="x-default" href="https://duzlem.io/periyodik-kontrol-hesaplama">
+
+
+<meta name="keywords" content="periyodik kontrol tarihi hesaplama, periyodik kontrol ne zaman yapılır, bir sonraki periyodik kontrol tarihi, periyodik kontrol süresi hesaplama, EK-III periyot, periyodik kontrol yazılımı, muayene kuruluşu yazılımı">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="Düzlem">
+<meta name="theme-color" content="#FAFAF7">
+
+
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Düzlem">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Periyodik Kontrol Tarihi Hesaplama | Düzlem">
+<meta property="og:description" content="Ekipmanı seçin, son kontrol tarihini girin: bir sonraki periyodik kontrolün en geç tarihi. 81 ekipman, EK-III tablolarındaki sürelerle.">
+<meta property="og:url" content="https://duzlem.io/periyodik-kontrol-hesaplama">
+<meta property="og:image" content="https://duzlem.io/assets/img/og-duzlem.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Düzlem — periyodik kontrol yazılımı">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Periyodik Kontrol Tarihi Hesaplama | Düzlem">
+<meta name="twitter:description" content="Ekipmanı seçin, son kontrol tarihini girin: bir sonraki periyodik kontrolün en geç tarihi. 81 ekipman, EK-III tablolarındaki sürelerle.">
+<meta name="twitter:image" content="https://duzlem.io/assets/img/og-duzlem.png">
+<meta name="twitter:image:alt" content="Düzlem — periyodik kontrol yazılımı">
+
+
+<link rel="alternate" type="application/rss+xml"
+      title="Düzlem — Mevzuat Rehberi"
+      href="https://duzlem.io/mevzuat.xml">
+
+<link rel="icon" href="https://duzlem.io/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="https://duzlem.io/assets/img/favicon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="https://duzlem.io/assets/img/favicon-180.png">
+
+
+
+<link rel="preload" href="/assets/font/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/font/sora-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;font-display:swap;src:url('/assets/font/inter-400-latin.woff2') format('woff2')}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 800;font-display:swap;src:url('/assets/font/jetbrainsmono-400-latin.woff2') format('woff2')}@font-face{font-family:'Sora';font-style:normal;font-weight:400 800;font-display:swap;src:url('/assets/font/sora-600-latin.woff2') format('woff2')}</style>
+<link rel="stylesheet" href="https://duzlem.io/assets/css/duzlem.v1795826419.css">
+
+
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://duzlem.io/#website","name":"Düzlem","url":"https://duzlem.io","description":"Muayene kuruluşları, OSGB'ler, mühendislik büroları ve kalibrasyon laboratuvarları için periyodik kontrol raporu ve kalibrasyon takip yazılımı.","inLanguage":"tr-TR","publisher":{"@id":"https://duzlem.io/#kurulus"}},{"@type":"Organization","@id":"https://duzlem.io/#kurulus","name":"Düzlem","legalName":"Düzlem Yazılım","url":"https://duzlem.io","publishingPrinciples":"https://duzlem.io/yayin-ilkeleri","email":"admin@duzlem.io","description":"Muayene kuruluşları, OSGB'ler, mühendislik büroları ve kalibrasyon laboratuvarları için periyodik kontrol raporu ve kalibrasyon takip yazılımı.","address":{"@type":"PostalAddress","streetAddress":"Hacıhalil Mah. 1207. Sk. No:1","postalCode":"41400","addressLocality":"Gebze","addressRegion":"Kocaeli","addressCountry":"TR"},"logo":{"@type":"ImageObject","@id":"https://duzlem.io/#logo","url":"https://duzlem.io/assets/img/logo-512.png","width":512,"height":512,"caption":"Düzlem","copyrightNotice":"© 2026 Düzlem","creditText":"Düzlem","creator":{"@type":"Organization","@id":"https://duzlem.io/#kurulus","name":"Düzlem"},"license":"https://duzlem.io/gorsel-kullanim","acquireLicensePage":"https://duzlem.io/gorsel-kullanim#izin"},"image":{"@type":"ImageObject","@id":"https://duzlem.io/#gorsel","url":"https://duzlem.io/assets/img/og-duzlem.png","width":1200,"height":630,"copyrightNotice":"© 2026 Düzlem","creditText":"Düzlem","creator":{"@type":"Organization","@id":"https://duzlem.io/#kurulus","name":"Düzlem"},"license":"https://duzlem.io/gorsel-kullanim","acquireLicensePage":"https://duzlem.io/gorsel-kullanim#izin"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"admin@duzlem.io","availableLanguage":["Turkish"],"areaServed":"TR"},"areaServed":{"@type":"Country","name":"Türkiye"},"knowsAbout":["İş ekipmanlarının periyodik kontrolü","Periyodik kontrol raporu hazırlama","İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği","Muayene kuruluşu rapor yönetimi","Kaldırma ve iletme ekipmanları muayenesi","Basınçlı kap periyodik kontrolü","Elektrik tesisatı periyodik kontrolü"],"sameAs":["https://www.linkedin.com/company/duzlem-yazilim/"]},{"@type":"LocalBusiness","@id":"https://duzlem.io/#yerel-kurulus","name":"Düzlem","url":"https://duzlem.io","email":"admin@duzlem.io","description":"Muayene kuruluşları, OSGB'ler, mühendislik büroları ve kalibrasyon laboratuvarları için periyodik kontrol raporu ve kalibrasyon takip yazılımı.","image":"https://duzlem.io/assets/img/og-duzlem.png","parentOrganization":{"@id":"https://duzlem.io/#kurulus"},"address":{"@type":"PostalAddress","streetAddress":"Hacıhalil Mah. 1207. Sk. No:1","postalCode":"41400","addressLocality":"Gebze","addressRegion":"Kocaeli","addressCountry":"TR"},"areaServed":{"@type":"Country","name":"Türkiye"}},{"@type":"SoftwareApplication","@id":"https://duzlem.io/#yazilim","name":"Düzlem","url":"https://duzlem.io","applicationCategory":"BusinessApplication","applicationSubCategory":"Periyodik Kontrol ve Muayene Yönetimi","operatingSystem":"Web","inLanguage":"tr-TR","description":"Muayene kuruluşları, OSGB'ler, mühendislik büroları ve kalibrasyon laboratuvarları için periyodik kontrol raporu ve kalibrasyon takip yazılımı.","image":"https://duzlem.io/assets/img/og-duzlem.png","publisher":{"@id":"https://duzlem.io/#kurulus"},"featureList":["Hazır şablonlar ve ücretsiz aktarım","Çevrimdışı saha modu","Saha fotoğrafı ve konum kanıtı","Excel formülüyle hesap","Kurumsal formatta PDF","Revizyon ve onay zinciri","Karekodlu rapor doğrulama","Ekipman karekodu","Geçersizlik Radarı","Personel aktivite takibi","Olay ve işlem geçmişi","Denetim hazırlık skoru","Kalibrasyon ve ara doğrulama takibi","Doküman ve yönetmelik arşivi","Teklif → iş emri → rapor","Personel yetkileri ve yetkinlik kontrolü","Müşteri portalı","Kontrol ve kalibrasyon hatırlatmaları","Veri dışa aktarma","İSG-KATİP entegrasyonu","Nitelikli e-imza","Google Maps entegrasyonu"],"audience":{"@type":"BusinessAudience","audienceType":"Muayene kuruluşları, OSGB'ler, mühendislik büroları ve kalibrasyon laboratuvarları"},"mainEntityOfPage":"https://duzlem.io/periyodik-kontrol-yazilimi","softwareHelp":{"@type":"CreativeWork","name":"Sık sorulan sorular","url":"https://duzlem.io/sss"}},{"@type":"WebPage","@id":"https://duzlem.io/periyodik-kontrol-hesaplama#webpage","url":"https://duzlem.io/periyodik-kontrol-hesaplama","name":"Periyodik Kontrol Tarihi Hesaplama | Düzlem","description":"Ekipmanı seçin, son kontrol tarihini girin: bir sonraki periyodik kontrolün en geç tarihi. 81 ekipman, EK-III tablolarındaki sürelerle.","inLanguage":"tr-TR","isPartOf":{"@id":"https://duzlem.io/#website"},"mainEntity":{"@id":"https://duzlem.io/periyodik-kontrol-hesaplama#arac"},"breadcrumb":{"@id":"https://duzlem.io/periyodik-kontrol-hesaplama#breadcrumb"},"dateModified":"2026-11-09"},{"@type":"WebApplication","@id":"https://duzlem.io/periyodik-kontrol-hesaplama#arac","name":"Periyodik kontrol tarihi hesaplayıcı","url":"https://duzlem.io/periyodik-kontrol-hesaplama","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","inLanguage":"tr-TR","isAccessibleForFree":true,"publisher":{"@id":"https://duzlem.io/#kurulus"}},{"@type":"BreadcrumbList","@id":"https://duzlem.io/periyodik-kontrol-hesaplama#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://duzlem.io/"},{"@type":"ListItem","position":2,"name":"Mevzuat","item":"https://duzlem.io/mevzuat"},{"@type":"ListItem","position":3,"name":"Periyodik Kontrol Tarihi Hesaplama"}]},{"@type":"FAQPage","@id":"https://duzlem.io/periyodik-kontrol-hesaplama#faq","inLanguage":"tr-TR","mainEntity":[{"@type":"Question","name":"Periyodik kontrol tarihi nasıl hesaplanır?","acceptedAnswer":{"@type":"Answer","text":"Son periyodik kontrol tarihine, ekipmanın İş Ekipmanları Yönetmeliği EK-III tablosundaki süresi eklenir. Örneğin 31.08.2026'da kontrol edilen bir yapı iskelesinin süresi 6 ay olduğundan bir sonraki kontrol en geç 28.02.2027'dir."}},{"@type":"Question","name":"Tablodaki süreler kesin süre mi, en uzun süre mi?","acceptedAnswer":{"@type":"Answer","text":"En uzun süredir. İmalatçı talimatı, ilgili standart ya da iş yerinin risk değerlendirmesi daha kısa bir süre öngörüyorsa kontrol o süreye göre yapılır. Ekipmanda onarım, değişiklik ya da hasar olduysa süre beklenmeden yeniden kontrol gerekir."}},{"@type":"Question","name":"Elektrik ve topraklama tesisatı kaç yılda bir kontrol edilir?","acceptedAnswer":{"@type":"Answer","text":"EK-III Tablo-3'e göre elektrik tesisatı ve topraklama tesisatı için süre: \"Standartlarda süre yoksa 1 yıl\". İlgili standart daha kısa bir süre veriyorsa o uygulanır. Ölçümün nasıl yapıldığı AG topraklama ölçümü rehberinde anlatılıyor."}},{"@type":"Question","name":"Periyodik kontrol süresi geçerse ne olur?","acceptedAnswer":{"@type":"Answer","text":"İşveren, periyodik kontrolü gecikmeden yaptırmakla yükümlüdür. Süresi geçmiş kontrol, denetimde idari para cezasına ve iş kazasında işverenin sorumluluğunun ağırlaşmasına yol açabilir. Ayrıntılar periyodik kontrol yapılmazsa ne olur rehberinde."}},{"@type":"Question","name":"Hesaplanan tarih resmî bir belge yerine geçer mi?","acceptedAnswer":{"@type":"Answer","text":"Hayır. Hesaplayıcı yalnızca bilgilendirme amaçlıdır; sonucu kesin değildir ve periyodik kontrol raporunun ya da uygunluk beyanının yerine geçmez. Düzlem bir yazılım işletmesidir; periyodik kontrol ya da muayene hizmeti vermez ve bu alanda yetkili ya da akredite bir kuruluş değildir. Geçerli süreyi periyodik kontrolü yapan yetkili kişiye doğrulatın."}}]}]}</script>
+</head>
+<body class="">
+
+<svg class="ikon-sprite" aria-hidden="true" focusable="false"><defs><symbol id="i-akis" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="6.5" height="5" rx="1.5"/><rect x="14.5" y="4" width="6.5" height="5" rx="1.5"/><rect x="8.75" y="15" width="6.5" height="5" rx="1.5"/><path d="M6.25 9v2.5a2 2 0 0 0 2 2h.5M17.75 9v2.5a2 2 0 0 1-2 2h-.5"/></symbol><symbol id="i-rapor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8.5Z"/><path d="M13.5 3v5.5H19"/><path d="M8.5 13h7M8.5 16.5h4.5"/></symbol><symbol id="i-sablon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="3" width="11.5" height="14" rx="2"/><path d="M16 21H6a2 2 0 0 1-2-2V7"/><path d="M11.5 7.5h5.5M11.5 11h3.5"/></symbol><symbol id="i-mevzuat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v17M8 21h8M5 7.5l7-2.5 7 2.5"/><path d="M2.5 13.5 5 8l2.5 5.5a2.75 2.75 0 0 1-5 0Z"/><path d="M16.5 13.5 19 8l2.5 5.5a2.75 2.75 0 0 1-5 0Z"/></symbol><symbol id="i-paket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 12.4 12.4 20.4a2 2 0 0 1-2.8 0l-6-6a2 2 0 0 1-.6-1.5V5a2 2 0 0 1 2-2h7.9a2 2 0 0 1 1.4.6l6.1 6.1a2 2 0 0 1 0 2.7Z"/><circle cx="7.6" cy="7.6" r="1.4"/></symbol><symbol id="i-kurum" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5.5 21V5.5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1V21"/><path d="M13.5 10.5h4a1 1 0 0 1 1 1V21"/><path d="M8 8.5h3M8 12.5h3M8 16.5h3"/></symbol><symbol id="i-sss" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.4 9.3a2.7 2.7 0 0 1 5.2 1c0 1.8-2.6 2.2-2.6 4"/><path d="M12 17.6h.01"/></symbol><symbol id="i-rehber" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6S10 4.5 4 4.5v13c6 0 8 2.1 8 2.1s2-2.1 8-2.1v-13c-6 0-8 2.1-8 2.1Z"/><path d="M12 6.6v13"/></symbol><symbol id="i-ekipman" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 4.6a5 5 0 0 0-6.7 6.3l-4.6 4.6a2.1 2.1 0 0 0 3 3l4.6-4.6a5 5 0 0 0 6.3-6.7l-2.9 2.9-2.6-.6-.6-2.6Z"/></symbol><symbol id="i-sozluk" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v17H7.5A2.5 2.5 0 0 0 5 21.5Z"/><path d="M5 19h14"/><path d="m9.6 13 2.4-6.2L14.4 13M10.4 11.2h3.2"/></symbol><symbol id="i-yazilim" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8.5 21h7M12 16.5V21"/><path d="m9.8 8.3-2.3 2 2.3 2M14.2 8.3l2.3 2-2.3 2"/></symbol><symbol id="i-radar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12h.01"/></symbol><symbol id="i-zincir" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.2 13.4a3.9 3.9 0 0 0 5.6 0l2.9-2.9a3.9 3.9 0 1 0-5.6-5.5l-1.6 1.7"/><path d="M13.8 10.6a3.9 3.9 0 0 0-5.6 0l-2.9 2.9a3.9 3.9 0 1 0 5.6 5.5l1.6-1.7"/></symbol><symbol id="i-modul" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.6"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.6"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></symbol><symbol id="i-liste" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6.5h10.5M9.5 12h10.5M9.5 17.5h7"/><path d="m3.5 6.3 1.3 1.3L7.3 5M3.5 11.8l1.3 1.3L7.3 10.5M3.5 17.3l1.3 1.3L7.3 16"/></symbol><symbol id="i-dogrula" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.6 4.6 5.5v5.9c0 4.5 3.1 8.3 7.4 9.8 4.3-1.5 7.4-5.3 7.4-9.8V5.5Z"/><path d="m9 11.9 2.2 2.2 4.2-4.4"/></symbol><symbol id="i-kilit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10.5" rx="2"/><path d="M8 10V7.2a4 4 0 0 1 8 0V10"/><path d="M12 14v2.5"/></symbol><symbol id="i-belge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.6 13.4-1.4 8.1 4.8-2.4 4.8 2.4-1.4-8.1"/></symbol><symbol id="i-demo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10.2 8.4 5.6 3.6-5.6 3.6Z"/></symbol><symbol id="i-urun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5h6.5V10"/><path d="m20.5 3.5-8.5 8.5"/><path d="M18 14v4.5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-10a2 2 0 0 1 2-2h4.5"/></symbol><symbol id="i-hakkinda" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5.4"/><path d="M12 7.6h.01"/></symbol><symbol id="i-iletisim" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 11.6a8 8 0 0 1-11.5 7.2L4 20.3l1.5-4.8A8 8 0 1 1 20.5 11.6Z"/><path d="M9 11.6h.01M12 11.6h.01M15 11.6h.01"/></symbol><symbol id="i-telefon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.2h2.9l1.5 3.9-2 1.3a12.2 12.2 0 0 0 5.6 5.6l1.3-2 3.9 1.5v2.9a2 2 0 0 1-2.2 2A17.6 17.6 0 0 1 4.6 5.4a2 2 0 0 1 2-2.2Z"/></symbol><symbol id="i-eposta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.6 6.6 8.4 6 8.4-6"/></symbol></defs></svg>
+<a class="skip-link" href="#main">Ana içeriğe geç</a>
+
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+
+    <a class="brand" href="https://duzlem.io" aria-label="Düzlem — ana sayfa">
+      <img class="brand__logo"
+           src="https://duzlem.io/assets/img/logo-yatay.png"
+           srcset="https://duzlem.io/assets/img/logo-yatay.png 1x, https://duzlem.io/assets/img/logo-yatay@2x.png 2x"
+           width="145" height="28" alt="Düzlem" decoding="async">
+    </a>
+
+    
+    <nav class="nav" aria-label="Ana menü" data-menu>
+                                  <details class="nav__grup" data-menu-grup>
+            <summary class="nav__link">Yazılım<svg class="nav__ok" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <ul class="nav__panel">
+                              <li><a class="" href="https://duzlem.io/periyodik-kontrol-yazilimi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-yazilim"/></svg>Periyodik kontrol yazılımı</a></li>
+                              <li><a class="" href="https://duzlem.io/kalibrasyon-yazilimi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-belge"/></svg>Kalibrasyon yazılımı</a></li>
+                              <li><a class="" href="https://duzlem.io/ornek-raporlar"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-rapor"/></svg>Örnek raporlar</a></li>
+                              <li><a class="" href="https://duzlem.io/dogrula"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-dogrula"/></svg>Rapor doğrula</a></li>
+                          </ul>
+          </details>
+                                          <details class="nav__grup" data-menu-grup>
+            <summary class="nav__link">Kontrol formları<svg class="nav__ok" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <ul class="nav__panel">
+                              <li><a class="" href="https://duzlem.io/sablonlar"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-sablon"/></svg>Periyodik kontrol formları</a></li>
+                              <li><a class="" href="https://duzlem.io/sablonlar/a-z"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Form A-Z dizini</a></li>
+                          </ul>
+          </details>
+                                          <details class="nav__grup" data-menu-grup>
+            <summary class="nav__link">Ekipman rehberi<svg class="nav__ok" width="10" height="10" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <ul class="nav__panel">
+                              <li><a class="" href="https://duzlem.io/periyodik-kontrol"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Periyodik kontrol ekipmanları</a></li>
+                              <li><a class="" href="https://duzlem.io/kalibrasyon"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-belge"/></svg>Kalibrasyon cihazları</a></li>
+                          </ul>
+          </details>
+                                <a class="nav__link"
+             href="https://duzlem.io/mevzuat"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-mevzuat"/></svg>Mevzuat</a>
+                                <a class="nav__link"
+             href="https://duzlem.io/fiyatlandirma"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-paket"/></svg>Fiyatlar</a>
+                  </nav>
+
+    <div class="site-header__cta">
+      <a class="nav__ara" href="https://duzlem.io/ara" aria-label="Sitede ara" title="Ara">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <circle cx="8" cy="8" r="5.2" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 12l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </a>
+      
+            <a class="btn btn--ink btn--sm" href="https://duzlem.io/demo">
+        Ücretsiz demo
+        <svg class="btn__arrow" width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+
+    <button class="nav-toggle" type="button" data-nav-toggle
+            aria-expanded="false" aria-controls="mobil-menu" aria-label="Menüyü aç">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+        <path d="M2 5h14M2 9h14M2 13h14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+  </div>
+
+  <div class="mobile-nav" id="mobil-menu" data-mobile-nav>
+    <div class="container">
+      
+                        <details class="mobile-nav__grup">
+            <summary>Yazılım<svg class="nav__ok" width="12" height="12" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <ul>
+                              <li><a href="https://duzlem.io/periyodik-kontrol-yazilimi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-yazilim"/></svg>Periyodik kontrol yazılımı</a></li>
+                              <li><a href="https://duzlem.io/kalibrasyon-yazilimi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-belge"/></svg>Kalibrasyon yazılımı</a></li>
+                              <li><a href="https://duzlem.io/ornek-raporlar"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-rapor"/></svg>Örnek raporlar</a></li>
+                              <li><a href="https://duzlem.io/dogrula"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-dogrula"/></svg>Rapor doğrula</a></li>
+                          </ul>
+          </details>
+                                <details class="mobile-nav__grup">
+            <summary>Kontrol formları<svg class="nav__ok" width="12" height="12" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <ul>
+                              <li><a href="https://duzlem.io/sablonlar"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-sablon"/></svg>Periyodik kontrol formları</a></li>
+                              <li><a href="https://duzlem.io/sablonlar/a-z"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Form A-Z dizini</a></li>
+                          </ul>
+          </details>
+                                <details class="mobile-nav__grup">
+            <summary>Ekipman rehberi<svg class="nav__ok" width="12" height="12" viewBox="0 0 10 10" fill="none" aria-hidden="true"><path d="M2 3.5l3 3 3-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+            <ul>
+                              <li><a href="https://duzlem.io/periyodik-kontrol"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Periyodik kontrol ekipmanları</a></li>
+                              <li><a href="https://duzlem.io/kalibrasyon"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-belge"/></svg>Kalibrasyon cihazları</a></li>
+                          </ul>
+          </details>
+                                <a href="https://duzlem.io/mevzuat"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-mevzuat"/></svg>Mevzuat</a>
+                                <a href="https://duzlem.io/fiyatlandirma"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-paket"/></svg>Fiyatlar</a>
+                    <a href="https://duzlem.io/ara">Ara</a>
+            <a class="btn btn--ink btn--block" href="https://duzlem.io/demo">Ücretsiz demo alın</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+
+<section class="page-head ana-sahne sbt-ust sbt-durgun">
+  <div class="container">
+    <nav class="crumbs" aria-label="Sayfa yolu">
+                  <a href="https://duzlem.io">Ana Sayfa</a>
+        <span aria-hidden="true">/</span>
+                        <a href="https://duzlem.io/mevzuat">Mevzuat</a>
+        <span aria-hidden="true">/</span>
+                        <span>Periyodik Kontrol Tarihi Hesaplama</span>
+            </nav>
+
+    <span class="h1-kicker">Ücretsiz araç · EK-III süreleri</span>
+    <h1 class="display-2 baslik-uzun">Periyodik Kontrol Tarihi Hesaplama</h1>
+
+    <p class="lede" style="max-width:62ch; margin-top:20px">
+      Ekipmanı seçin, son periyodik kontrol tarihini girin: bir sonraki kontrolün <strong>en geç</strong>
+      yapılması gereken tarihi görün. 81 ekipman, İş Ekipmanları Yönetmeliği EK-III
+      tablolarındaki sürelerle. Sürelerin tamamı <a href="https://duzlem.io/mevzuat/periyodik-kontrol-periyot-tablosu">periyot tablosunda</a>.
+    </p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container" style="max-width:760px">
+
+    <form class="form hesap-form" method="get" action="https://duzlem.io/periyodik-kontrol-hesaplama#sonuc">
+      <div class="field">
+        <label for="h-ekipman">Ekipman</label>
+        
+        <select id="h-ekipman" name="ekipman" required data-ekipman-ara>
+          <option value="">Seçin…</option>
+                      <optgroup label="Kaldırma ve iletme ekipmanları (EK-III Tablo-2)">
+                              <option value="krenler-koprulu-portal-mobil-kule-doner-kollu-ve-benzeri" >Krenler (köprülü, portal, mobil, kule, döner kollu ve benzeri)</option>
+                              <option value="vincler-ve-kaldirma-techizatlari" >Vinçler ve kaldırma teçhizatları</option>
+                              <option value="endustriyel-araclar-forklift-transpalet-ve-benzeri" >Endüstriyel araçlar (forklift, transpalet ve benzeri)</option>
+                              <option value="kaldirma-aksesuarlari-ve-tasiyicilar-sapanlar-kiskaclar-vakum-ve" >Kaldırma aksesuarları ve taşıyıcılar (sapanlar, kıskaçlar, vakum ve manyetik kaldırıcılar)</option>
+                              <option value="yukseltilebilen-seyyar-is-platformlari" >Yükseltilebilen seyyar iş platformları</option>
+                              <option value="sutunlu-calisma-platformlari" >Sütunlu çalışma platformları</option>
+                              <option value="asili-erisim-donanimlari" >Asılı erişim donanımları</option>
+                              <option value="mobil-erisim-ve-calisma-kuleleri" >Mobil erişim ve çalışma kuleleri</option>
+                              <option value="kaldirma-tablalari" >Kaldırma tablaları</option>
+                              <option value="arac-kaldirma-liftleri" >Araç kaldırma liftleri</option>
+                              <option value="insaat-asansorleri" >İnşaat asansörleri</option>
+                              <option value="yuk-asansorleri" >Yük asansörleri</option>
+                              <option value="servis-asansorleri" >Servis asansörleri</option>
+                              <option value="kren-asansorleri" >Kren asansörleri</option>
+                              <option value="egimli-yuk-tasima-tertibatlari" >Eğimli yük taşıma tertibatları</option>
+                              <option value="hareket-engelliler-icin-guc-tahrikli-kaldirma-platformlari" >Hareket engelliler için güç tahrikli kaldırma platformları</option>
+                              <option value="ruzgar-turbinlerindeki-kaldirma-donanimlari" >Rüzgâr türbinlerindeki kaldırma donanımları</option>
+                              <option value="yuruyen-merdivenler-ve-yuruyen-yollar" >Yürüyen merdivenler ve yürüyen yollar</option>
+                              <option value="surekli-tasima-donanimlari-konveyorler" >Sürekli taşıma donanımları (konveyörler)</option>
+                              <option value="kablolu-tasima-tesisatlari" >Kablolu taşıma tesisatları</option>
+                              <option value="manipulatorler" >Manipülatörler</option>
+                              <option value="ucak-yer-destek-donanimlari" >Uçak yer destek donanımları</option>
+                              <option value="yapi-iskeleleri" >Yapı iskeleleri</option>
+                          </optgroup>
+                      <optgroup label="Basınçlı kaplar ve tesisatlar (EK-III Tablo-1)">
+                              <option value="buhar-ve-kizgin-su-kazanlari" >Buhar ve kızgın su kazanları</option>
+                              <option value="isitma-kalorifer-kazanlari" >Isıtma (kalorifer) kazanları</option>
+                              <option value="kizgin-yag-kazanlari" >Kızgın yağ kazanları</option>
+                              <option value="sivilastirilmis-gaz-tanklari-lpg-ve-benzeri-yer-alti-ve-yer-ustu" >Sıvılaştırılmış gaz tankları (LPG ve benzeri, yer altı ve yer üstü)</option>
+                              <option value="basincli-hava-ve-gaz-tanklari-kompresor-tanki-dahil" >Basınçlı hava ve gaz tankları (kompresör tankı dâhil)</option>
+                              <option value="kapali-genlesme-tanklari" >Kapalı genleşme tankları</option>
+                              <option value="boyler-ve-akumulasyon-tanklari" >Boyler ve akümülasyon tankları</option>
+                              <option value="boyama-makinalari-kazanlari" >Boyama makinaları (kazanları)</option>
+                              <option value="kriyojenik-tanklar" >Kriyojenik tanklar</option>
+                              <option value="buharli-pisirme-kazanlari" >Buharlı pişirme kazanları</option>
+                              <option value="otoklav" >Otoklav</option>
+                              <option value="tehlikeli-sivi-depolama-tanki-atmosferik-bombeli-yatay-dikey" >Tehlikeli sıvı depolama tankı (atmosferik; bombeli yatay/dikey silindirik, prizmatik; çelik veya termoplastik)</option>
+                              <option value="tehlikeli-sivi-depolama-tanki-atmosferik-dik-silindirik-yer-ustu" >Tehlikeli sıvı depolama tankı (atmosferik, dik silindirik, yer üstü, çelik kaynaklı)</option>
+                          </optgroup>
+                      <optgroup label="Tesisatlar: elektrik, yangın, havalandırma (EK-III Tablo-3)">
+                              <option value="elektrik-tesisati-ve-topraklama-tesisati" >Elektrik tesisatı ve topraklama tesisatı</option>
+                              <option value="yildirimdan-korunma-tesisati" >Yıldırımdan korunma tesisatı</option>
+                              <option value="akumulator" >Akümülatör</option>
+                              <option value="transformator" >Transformatör</option>
+                              <option value="jenerator" >Jeneratör</option>
+                              <option value="katodik-koruma-tesisati" >Katodik koruma tesisatı</option>
+                              <option value="yangin-sondurme-otomatik-yagmurlama-gazli-sondurme-mutfak-davlumbaz" >Yangın söndürme, otomatik yağmurlama, gazlı söndürme, mutfak davlumbaz söndürme sistemleri</option>
+                              <option value="portatif-yangin-sonduruculer" >Portatif yangın söndürücüler</option>
+                              <option value="kacis-yolu-basinclandirma-ve-duman-tahliye-sistemleri" >Kaçış yolu basınçlandırma ve duman tahliye sistemleri</option>
+                              <option value="yangin-algilama-ve-uyari-sistemleri" >Yangın algılama ve uyarı sistemleri</option>
+                              <option value="havalandirma-ve-klima-tesisati" >Havalandırma ve klima tesisatı</option>
+                          </optgroup>
+                      <optgroup label="Tezgâhlar (EK-III Tablo-4)">
+                              <option value="mekanik-presler" >Mekanik presler</option>
+                              <option value="hidrolik-presler" >Hidrolik presler</option>
+                              <option value="pnomatik-presler" >Pnömatik presler</option>
+                              <option value="hidrolik-abkant-presler" >Hidrolik abkant presler</option>
+                              <option value="giyotin-makaslar" >Giyotin makaslar</option>
+                              <option value="torna-tezgahlari" >Torna tezgâhları</option>
+                              <option value="freze-tezgahlari" >Freze tezgâhları</option>
+                              <option value="isleme-merkezleri" >İşleme merkezleri</option>
+                              <option value="transfer-tipi-ve-ozel-amacli-tezgahlar" >Transfer tipi ve özel amaçlı tezgâhlar</option>
+                              <option value="hareketsiz-taslama-makineleri" >Hareketsiz taşlama makineleri</option>
+                              <option value="delme-makinalari" >Delme makinaları</option>
+                              <option value="soguk-metal-testereleri" >Soğuk metal testereleri</option>
+                              <option value="agac-isleme-tezgahlari" >Ağaç işleme tezgâhları</option>
+                              <option value="serit-testere-agac-isleme" >Şerit testere (ağaç işleme)</option>
+                              <option value="serit-testere-gida-isleme" >Şerit testere (gıda işleme)</option>
+                          </optgroup>
+                      <optgroup label="Endüstriyel raf ve kapılar (EK-III Tablo-5)">
+                              <option value="endustriyel-raflar" >Endüstriyel raflar</option>
+                              <option value="endustriyel-kapilar" >Endüstriyel kapılar</option>
+                          </optgroup>
+                      <optgroup label="İş makineleri (EK-III Tablo-6)">
+                              <option value="hidrolik-kazicilar-ekskavator" >Hidrolik kazıcılar (ekskavatör)</option>
+                              <option value="kazici-yukleyiciler-beko-loder" >Kazıcı yükleyiciler (beko loder)</option>
+                              <option value="yukleyiciler" >Yükleyiciler</option>
+                              <option value="cekici-dozerler" >Çekici dozerler</option>
+                              <option value="greyderler" >Greyderler</option>
+                              <option value="skreyperler" >Skreyperler</option>
+                              <option value="damperli-kamyonlar" >Damperli kamyonlar</option>
+                              <option value="boru-doseyiciler" >Boru döşeyiciler</option>
+                              <option value="trencerler" >Trençerler</option>
+                              <option value="toprak-ve-cop-sikistiricilar" >Toprak ve çöp sıkıştırıcılar</option>
+                              <option value="halatli-kazicilar" >Halatlı kazıcılar</option>
+                              <option value="sondaj-makinalari" >Sondaj makinaları</option>
+                              <option value="yol-duzeltme-makinalari" >Yol düzeltme makinaları</option>
+                              <option value="zemin-stabilize-makinalari" >Zemin stabilize makinaları</option>
+                              <option value="zemin-sikistirma-makinalari" >Zemin sıkıştırma makinaları</option>
+                              <option value="asfaltlama-makinalari" >Asfaltlama makinaları</option>
+                              <option value="beton-pompasi" >Beton pompası</option>
+                          </optgroup>
+                  </select>
+      </div>
+
+      <div class="field">
+        <label for="h-tarih">Son periyodik kontrol tarihi</label>
+        <input id="h-tarih" name="tarih" type="date" value="" max="2026-12-12" required>
+      </div>
+
+      <button class="btn btn--ink" type="submit">Sonraki tarihi hesapla</button>
+    </form>
+
+    <div id="sonuc" aria-live="polite">
+          </div>
+
+    <div class="yazi-govde" style="margin-top:40px">
+      <h2 id="nasil-hesaplanir">Nasıl hesaplanıyor?</h2>
+      <p>Son kontrol tarihine, ekipmanın EK-III tablosundaki süresi eklenir. Tablodaki süreler <strong>azami</strong> sürelerdir; üç durumda kontrol daha erken yapılmalıdır:</p>
+      <ul>
+        <li><strong>İmalatçı talimatı</strong> daha kısa süre veriyorsa (talimat bağlayıcıdır).</li>
+        <li><strong>İlgili standart</strong> daha kısa süre veriyorsa (özellikle kaldırma aksesuarlarında).</li>
+        <li><strong>Risk değerlendirmesi</strong> gerektiriyorsa: ağır kullanım, aşındırıcı ortam, açık havada çalışma.</li>
+      </ul>
+      <p>Ekipmanda değişiklik, onarım ya da hasar olduysa süre beklenmeden yeniden kontrol gerekir; bu durumların listesi
+        <a href="https://duzlem.io/mevzuat/periyodik-kontrol-ne-zaman-yapilir">periyodik kontrol ne zaman yapılır</a> rehberinde. Sürelerin nasıl belirlendiği
+        <a href="https://duzlem.io/mevzuat/periyodik-kontrol-periyotlari-nasil-belirlenir">periyot belirleme rehberinde</a>,
+        kontrolü kimlerin yapabileceği <a href="https://duzlem.io/mevzuat/periyodik-kontrolu-kimler-yapabilir">yetki rehberinde</a>.</p>
+      <p>Birden çok ekipmanınız mı var? <a href="https://duzlem.io/periyodik-kontrol-takip-cizelgesi">Periyodik kontrol takip çizelgesi</a>
+        ile hepsinin sonraki kontrol tarihlerini tek çizelgede görün ve Excel'e aktarın.</p>
+    </div>
+
+    
+    <aside class="bilgi-uyarisi" id="hesap-uyari-baslik" aria-label="Bilgilendirme notu">
+  <p class="bilgi-uyarisi__baslik">Bilgilendirme notu</p>
+  <p>
+    Bu sayfadaki bilgiler, hesaplamalar ve listeler <strong>yalnızca genel bilgilendirme amaçlıdır</strong>;
+    doğruluğu, güncelliği ve eksiksizliği garanti edilmez, kesin sonuç ya da resmî belge niteliği taşımaz.
+     Hesaplanan tarih, İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği EK-III&#039;teki en uzun süreye göre bulunur; imalatçı talimatı, ilgili standart ya da iş yerinin risk değerlendirmesi daha kısa bir süre gerektirebilir. Bu sayfa periyodik kontrol raporu ya da uygunluk beyanı yerine geçmez; geçerli süreyi periyodik kontrolü yapan yetkili kişiye doğrulatın. Yasal sorumluluk işverendedir.   </p>
+  <p>
+    <strong>Düzlem bir yazılım işletmesidir.</strong> Periyodik kontrol, muayene, ölçüm ya da kalibrasyon hizmeti vermez;
+    bu alanlarda yetkili, akredite ya da lisanslı bir kuruluş değildir ve teknik, hukuki ya da mühendislik görüşü sunmaz.
+    Uygulamadan önce yürürlükteki mevzuatı ve ilgili standardı esas alın; kararı yetkili kişiye ya da akredite kuruluşa bırakın.
+    <a href="https://duzlem.io/kullanim-kosullari">Kullanım koşulları</a>
+  </p>
+</aside>
+
+    
+    <h2 class="detail-h2" id="sss" style="margin-top:40px">Sık sorulanlar</h2>
+    <div class="faq" style="margin-top:18px">
+              <details class="faq__item">
+          <summary class="faq__q">
+            <span>Periyodik kontrol tarihi nasıl hesaplanır?</span>
+            <svg class="faq__chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6.5 8 10.5l4-4" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="faq__a"><p>Son periyodik kontrol tarihine, ekipmanın İş Ekipmanları Yönetmeliği EK-III tablosundaki süresi eklenir. Örneğin 31.08.2026&#039;da kontrol edilen bir yapı iskelesinin süresi 6 ay olduğundan bir sonraki kontrol en geç 28.02.2027&#039;dir.</p></div>
+        </details>
+              <details class="faq__item">
+          <summary class="faq__q">
+            <span>Tablodaki süreler kesin süre mi, en uzun süre mi?</span>
+            <svg class="faq__chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6.5 8 10.5l4-4" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="faq__a"><p>En uzun süredir. İmalatçı talimatı, ilgili standart ya da iş yerinin risk değerlendirmesi daha kısa bir süre öngörüyorsa kontrol o süreye göre yapılır. Ekipmanda onarım, değişiklik ya da hasar olduysa süre beklenmeden yeniden kontrol gerekir.</p></div>
+        </details>
+              <details class="faq__item">
+          <summary class="faq__q">
+            <span>Elektrik ve topraklama tesisatı kaç yılda bir kontrol edilir?</span>
+            <svg class="faq__chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6.5 8 10.5l4-4" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="faq__a"><p>EK-III Tablo-3&#039;e göre elektrik tesisatı ve topraklama tesisatı için süre: &quot;Standartlarda süre yoksa 1 yıl&quot;. İlgili standart daha kısa bir süre veriyorsa o uygulanır. Ölçümün nasıl yapıldığı AG topraklama ölçümü rehberinde anlatılıyor.</p></div>
+        </details>
+              <details class="faq__item">
+          <summary class="faq__q">
+            <span>Periyodik kontrol süresi geçerse ne olur?</span>
+            <svg class="faq__chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6.5 8 10.5l4-4" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="faq__a"><p>İşveren, periyodik kontrolü gecikmeden yaptırmakla yükümlüdür. Süresi geçmiş kontrol, denetimde idari para cezasına ve iş kazasında işverenin sorumluluğunun ağırlaşmasına yol açabilir. Ayrıntılar periyodik kontrol yapılmazsa ne olur rehberinde.</p></div>
+        </details>
+              <details class="faq__item">
+          <summary class="faq__q">
+            <span>Hesaplanan tarih resmî bir belge yerine geçer mi?</span>
+            <svg class="faq__chev" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4 6.5 8 10.5l4-4" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </summary>
+          <div class="faq__a"><p>Hayır. Hesaplayıcı yalnızca bilgilendirme amaçlıdır; sonucu kesin değildir ve periyodik kontrol raporunun ya da uygunluk beyanının yerine geçmez. Düzlem bir yazılım işletmesidir; periyodik kontrol ya da muayene hizmeti vermez ve bu alanda yetkili ya da akredite bir kuruluş değildir. Geçerli süreyi periyodik kontrolü yapan yetkili kişiye doğrulatın.</p></div>
+        </details>
+          </div>
+    <p class="muted" style="margin-top:12px">İlgili rehberler:
+      <a href="https://duzlem.io/mevzuat/ag-topraklama-olcumu-nasil-yapilir">AG topraklama ölçümü</a> ·
+      <a href="https://duzlem.io/elektrik-ic-tesisat-kontrol-listesi">Elektrik iç tesisat kontrol listesi</a> ·
+      <a href="https://duzlem.io/mevzuat/periyodik-kontrol-yapilmazsa-ne-olur">Periyodik kontrol yapılmazsa ne olur?</a> ·
+      <a href="https://duzlem.io/sozluk">Terimler sözlüğü</a></p>
+
+    
+    <section class="gomme" aria-labelledby="sitenize-ekleyin">
+      <h2 class="detail-h2" id="sitenize-ekleyin">Hesaplayıcıyı sitenize ekleyin</h2>
+      <p>İSG, muayene ya da elektrik firmasıysanız bu hesaplayıcıyı ücretsiz olarak kendi sitenize koyabilirsiniz.
+        Aşağıdaki kodu sayfanıza yapıştırın: ziyaretçiniz ekipmanı ve tarihi sizin sayfanızda seçer, sonuç yeni sekmede açılır.
+        Kod betik ve çerez içermez; süreler bu sayfadaki tabloyla aynıdır.</p>
+      <label for="gomme-kodu" class="label">HTML kodu</label>
+      
+      <textarea id="gomme-kodu" class="gomme__kod" rows="8" readonly spellcheck="false" data-gomme-kod="&lt;form action=&quot;https://duzlem.io/periyodik-kontrol-hesaplama&quot; method=&quot;get&quot; target=&quot;_blank&quot; style=&quot;max-width:420px;padding:16px;border:1px solid #ccc;border-radius:8px;font:15px/1.4 sans-serif&quot;&gt;
+&lt;strong style=&quot;display:block;margin-bottom:8px&quot;&gt;Periyodik kontrol tarihi hesaplama&lt;/strong&gt;
+&lt;label for=&quot;dz-ekipman&quot; style=&quot;display:block&quot;&gt;Ekipman&lt;/label&gt;
+&lt;select id=&quot;dz-ekipman&quot; name=&quot;ekipman&quot; required style=&quot;width:100%;margin:4px 0 10px;padding:6px&quot;&gt;
+&lt;option value=&quot;&quot;&gt;Seçin…&lt;/option&gt;
+&lt;optgroup label=&quot;Kaldırma ve iletme ekipmanları (EK-III Tablo-2)&quot;&gt;
+&lt;option value=&quot;krenler-koprulu-portal-mobil-kule-doner-kollu-ve-benzeri&quot;&gt;Krenler (köprülü, portal, mobil, kule, döner kollu ve benzeri)&lt;/option&gt;
+&lt;option value=&quot;vincler-ve-kaldirma-techizatlari&quot;&gt;Vinçler ve kaldırma teçhizatları&lt;/option&gt;
+&lt;option value=&quot;endustriyel-araclar-forklift-transpalet-ve-benzeri&quot;&gt;Endüstriyel araçlar (forklift, transpalet ve benzeri)&lt;/option&gt;
+&lt;option value=&quot;kaldirma-aksesuarlari-ve-tasiyicilar-sapanlar-kiskaclar-vakum-ve&quot;&gt;Kaldırma aksesuarları ve taşıyıcılar (sapanlar, kıskaçlar, vakum ve manyetik kaldırıcılar)&lt;/option&gt;
+&lt;option value=&quot;yukseltilebilen-seyyar-is-platformlari&quot;&gt;Yükseltilebilen seyyar iş platformları&lt;/option&gt;
+&lt;option value=&quot;sutunlu-calisma-platformlari&quot;&gt;Sütunlu çalışma platformları&lt;/option&gt;
+&lt;option value=&quot;asili-erisim-donanimlari&quot;&gt;Asılı erişim donanımları&lt;/option&gt;
+&lt;option value=&quot;mobil-erisim-ve-calisma-kuleleri&quot;&gt;Mobil erişim ve çalışma kuleleri&lt;/option&gt;
+&lt;option value=&quot;kaldirma-tablalari&quot;&gt;Kaldırma tablaları&lt;/option&gt;
+&lt;option value=&quot;arac-kaldirma-liftleri&quot;&gt;Araç kaldırma liftleri&lt;/option&gt;
+&lt;option value=&quot;insaat-asansorleri&quot;&gt;İnşaat asansörleri&lt;/option&gt;
+&lt;option value=&quot;yuk-asansorleri&quot;&gt;Yük asansörleri&lt;/option&gt;
+&lt;option value=&quot;servis-asansorleri&quot;&gt;Servis asansörleri&lt;/option&gt;
+&lt;option value=&quot;kren-asansorleri&quot;&gt;Kren asansörleri&lt;/option&gt;
+&lt;option value=&quot;egimli-yuk-tasima-tertibatlari&quot;&gt;Eğimli yük taşıma tertibatları&lt;/option&gt;
+&lt;option value=&quot;hareket-engelliler-icin-guc-tahrikli-kaldirma-platformlari&quot;&gt;Hareket engelliler için güç tahrikli kaldırma platformları&lt;/option&gt;
+&lt;option value=&quot;ruzgar-turbinlerindeki-kaldirma-donanimlari&quot;&gt;Rüzgâr türbinlerindeki kaldırma donanımları&lt;/option&gt;
+&lt;option value=&quot;yuruyen-merdivenler-ve-yuruyen-yollar&quot;&gt;Yürüyen merdivenler ve yürüyen yollar&lt;/option&gt;
+&lt;option value=&quot;surekli-tasima-donanimlari-konveyorler&quot;&gt;Sürekli taşıma donanımları (konveyörler)&lt;/option&gt;
+&lt;option value=&quot;kablolu-tasima-tesisatlari&quot;&gt;Kablolu taşıma tesisatları&lt;/option&gt;
+&lt;option value=&quot;manipulatorler&quot;&gt;Manipülatörler&lt;/option&gt;
+&lt;option value=&quot;ucak-yer-destek-donanimlari&quot;&gt;Uçak yer destek donanımları&lt;/option&gt;
+&lt;option value=&quot;yapi-iskeleleri&quot;&gt;Yapı iskeleleri&lt;/option&gt;
+&lt;/optgroup&gt;
+&lt;optgroup label=&quot;Basınçlı kaplar ve tesisatlar (EK-III Tablo-1)&quot;&gt;
+&lt;option value=&quot;buhar-ve-kizgin-su-kazanlari&quot;&gt;Buhar ve kızgın su kazanları&lt;/option&gt;
+&lt;option value=&quot;isitma-kalorifer-kazanlari&quot;&gt;Isıtma (kalorifer) kazanları&lt;/option&gt;
+&lt;option value=&quot;kizgin-yag-kazanlari&quot;&gt;Kızgın yağ kazanları&lt;/option&gt;
+&lt;option value=&quot;sivilastirilmis-gaz-tanklari-lpg-ve-benzeri-yer-alti-ve-yer-ustu&quot;&gt;Sıvılaştırılmış gaz tankları (LPG ve benzeri, yer altı ve yer üstü)&lt;/option&gt;
+&lt;option value=&quot;basincli-hava-ve-gaz-tanklari-kompresor-tanki-dahil&quot;&gt;Basınçlı hava ve gaz tankları (kompresör tankı dâhil)&lt;/option&gt;
+&lt;option value=&quot;kapali-genlesme-tanklari&quot;&gt;Kapalı genleşme tankları&lt;/option&gt;
+&lt;option value=&quot;boyler-ve-akumulasyon-tanklari&quot;&gt;Boyler ve akümülasyon tankları&lt;/option&gt;
+&lt;option value=&quot;boyama-makinalari-kazanlari&quot;&gt;Boyama makinaları (kazanları)&lt;/option&gt;
+&lt;option value=&quot;kriyojenik-tanklar&quot;&gt;Kriyojenik tanklar&lt;/option&gt;
+&lt;option value=&quot;buharli-pisirme-kazanlari&quot;&gt;Buharlı pişirme kazanları&lt;/option&gt;
+&lt;option value=&quot;otoklav&quot;&gt;Otoklav&lt;/option&gt;
+&lt;option value=&quot;tehlikeli-sivi-depolama-tanki-atmosferik-bombeli-yatay-dikey&quot;&gt;Tehlikeli sıvı depolama tankı (atmosferik; bombeli yatay/dikey silindirik, prizmatik; çelik veya termoplastik)&lt;/option&gt;
+&lt;option value=&quot;tehlikeli-sivi-depolama-tanki-atmosferik-dik-silindirik-yer-ustu&quot;&gt;Tehlikeli sıvı depolama tankı (atmosferik, dik silindirik, yer üstü, çelik kaynaklı)&lt;/option&gt;
+&lt;/optgroup&gt;
+&lt;optgroup label=&quot;Tesisatlar: elektrik, yangın, havalandırma (EK-III Tablo-3)&quot;&gt;
+&lt;option value=&quot;elektrik-tesisati-ve-topraklama-tesisati&quot;&gt;Elektrik tesisatı ve topraklama tesisatı&lt;/option&gt;
+&lt;option value=&quot;yildirimdan-korunma-tesisati&quot;&gt;Yıldırımdan korunma tesisatı&lt;/option&gt;
+&lt;option value=&quot;akumulator&quot;&gt;Akümülatör&lt;/option&gt;
+&lt;option value=&quot;transformator&quot;&gt;Transformatör&lt;/option&gt;
+&lt;option value=&quot;jenerator&quot;&gt;Jeneratör&lt;/option&gt;
+&lt;option value=&quot;katodik-koruma-tesisati&quot;&gt;Katodik koruma tesisatı&lt;/option&gt;
+&lt;option value=&quot;yangin-sondurme-otomatik-yagmurlama-gazli-sondurme-mutfak-davlumbaz&quot;&gt;Yangın söndürme, otomatik yağmurlama, gazlı söndürme, mutfak davlumbaz söndürme sistemleri&lt;/option&gt;
+&lt;option value=&quot;portatif-yangin-sonduruculer&quot;&gt;Portatif yangın söndürücüler&lt;/option&gt;
+&lt;option value=&quot;kacis-yolu-basinclandirma-ve-duman-tahliye-sistemleri&quot;&gt;Kaçış yolu basınçlandırma ve duman tahliye sistemleri&lt;/option&gt;
+&lt;option value=&quot;yangin-algilama-ve-uyari-sistemleri&quot;&gt;Yangın algılama ve uyarı sistemleri&lt;/option&gt;
+&lt;option value=&quot;havalandirma-ve-klima-tesisati&quot;&gt;Havalandırma ve klima tesisatı&lt;/option&gt;
+&lt;/optgroup&gt;
+&lt;optgroup label=&quot;Tezgâhlar (EK-III Tablo-4)&quot;&gt;
+&lt;option value=&quot;mekanik-presler&quot;&gt;Mekanik presler&lt;/option&gt;
+&lt;option value=&quot;hidrolik-presler&quot;&gt;Hidrolik presler&lt;/option&gt;
+&lt;option value=&quot;pnomatik-presler&quot;&gt;Pnömatik presler&lt;/option&gt;
+&lt;option value=&quot;hidrolik-abkant-presler&quot;&gt;Hidrolik abkant presler&lt;/option&gt;
+&lt;option value=&quot;giyotin-makaslar&quot;&gt;Giyotin makaslar&lt;/option&gt;
+&lt;option value=&quot;torna-tezgahlari&quot;&gt;Torna tezgâhları&lt;/option&gt;
+&lt;option value=&quot;freze-tezgahlari&quot;&gt;Freze tezgâhları&lt;/option&gt;
+&lt;option value=&quot;isleme-merkezleri&quot;&gt;İşleme merkezleri&lt;/option&gt;
+&lt;option value=&quot;transfer-tipi-ve-ozel-amacli-tezgahlar&quot;&gt;Transfer tipi ve özel amaçlı tezgâhlar&lt;/option&gt;
+&lt;option value=&quot;hareketsiz-taslama-makineleri&quot;&gt;Hareketsiz taşlama makineleri&lt;/option&gt;
+&lt;option value=&quot;delme-makinalari&quot;&gt;Delme makinaları&lt;/option&gt;
+&lt;option value=&quot;soguk-metal-testereleri&quot;&gt;Soğuk metal testereleri&lt;/option&gt;
+&lt;option value=&quot;agac-isleme-tezgahlari&quot;&gt;Ağaç işleme tezgâhları&lt;/option&gt;
+&lt;option value=&quot;serit-testere-agac-isleme&quot;&gt;Şerit testere (ağaç işleme)&lt;/option&gt;
+&lt;option value=&quot;serit-testere-gida-isleme&quot;&gt;Şerit testere (gıda işleme)&lt;/option&gt;
+&lt;/optgroup&gt;
+&lt;optgroup label=&quot;Endüstriyel raf ve kapılar (EK-III Tablo-5)&quot;&gt;
+&lt;option value=&quot;endustriyel-raflar&quot;&gt;Endüstriyel raflar&lt;/option&gt;
+&lt;option value=&quot;endustriyel-kapilar&quot;&gt;Endüstriyel kapılar&lt;/option&gt;
+&lt;/optgroup&gt;
+&lt;optgroup label=&quot;İş makineleri (EK-III Tablo-6)&quot;&gt;
+&lt;option value=&quot;hidrolik-kazicilar-ekskavator&quot;&gt;Hidrolik kazıcılar (ekskavatör)&lt;/option&gt;
+&lt;option value=&quot;kazici-yukleyiciler-beko-loder&quot;&gt;Kazıcı yükleyiciler (beko loder)&lt;/option&gt;
+&lt;option value=&quot;yukleyiciler&quot;&gt;Yükleyiciler&lt;/option&gt;
+&lt;option value=&quot;cekici-dozerler&quot;&gt;Çekici dozerler&lt;/option&gt;
+&lt;option value=&quot;greyderler&quot;&gt;Greyderler&lt;/option&gt;
+&lt;option value=&quot;skreyperler&quot;&gt;Skreyperler&lt;/option&gt;
+&lt;option value=&quot;damperli-kamyonlar&quot;&gt;Damperli kamyonlar&lt;/option&gt;
+&lt;option value=&quot;boru-doseyiciler&quot;&gt;Boru döşeyiciler&lt;/option&gt;
+&lt;option value=&quot;trencerler&quot;&gt;Trençerler&lt;/option&gt;
+&lt;option value=&quot;toprak-ve-cop-sikistiricilar&quot;&gt;Toprak ve çöp sıkıştırıcılar&lt;/option&gt;
+&lt;option value=&quot;halatli-kazicilar&quot;&gt;Halatlı kazıcılar&lt;/option&gt;
+&lt;option value=&quot;sondaj-makinalari&quot;&gt;Sondaj makinaları&lt;/option&gt;
+&lt;option value=&quot;yol-duzeltme-makinalari&quot;&gt;Yol düzeltme makinaları&lt;/option&gt;
+&lt;option value=&quot;zemin-stabilize-makinalari&quot;&gt;Zemin stabilize makinaları&lt;/option&gt;
+&lt;option value=&quot;zemin-sikistirma-makinalari&quot;&gt;Zemin sıkıştırma makinaları&lt;/option&gt;
+&lt;option value=&quot;asfaltlama-makinalari&quot;&gt;Asfaltlama makinaları&lt;/option&gt;
+&lt;option value=&quot;beton-pompasi&quot;&gt;Beton pompası&lt;/option&gt;
+&lt;/optgroup&gt;
+&lt;/select&gt;
+&lt;label for=&quot;dz-tarih&quot; style=&quot;display:block&quot;&gt;Son periyodik kontrol tarihi&lt;/label&gt;
+&lt;input id=&quot;dz-tarih&quot; name=&quot;tarih&quot; type=&quot;date&quot; required style=&quot;width:100%;margin:4px 0 10px;padding:6px;box-sizing:border-box&quot;&gt;
+&lt;button type=&quot;submit&quot; style=&quot;padding:8px 14px;cursor:pointer&quot;&gt;Sonraki tarihi hesapla&lt;/button&gt;
+&lt;p style=&quot;margin:10px 0 0;font-size:12px;color:#555&quot;&gt;Bilgilendirme amaçlıdır; sonuç kesin değildir ve resmî belge niteliği taşımaz. Süreler: İş Ekipmanları Yönetmeliği EK-III (en uzun süre). Hesaplayıcı: &lt;a href=&quot;https://duzlem.io/periyodik-kontrol-hesaplama&quot;&gt;Düzlem&lt;/a&gt;&lt;/p&gt;
+&lt;/form&gt;"></textarea>
+      <noscript><p class="muted">Kodu görmek için tarayıcınızda JavaScript'i açın.</p></noscript>
+      <p><button type="button" class="btn btn--ghost btn--sm" data-kopyala="#gomme-kodu" hidden>Kodu kopyala</button>
+        <span class="muted" data-kopyala-durum aria-live="polite"></span></p>
+      <p class="muted">Kodu dilediğiniz gibi biçimlendirebilirsiniz; yalnız altındaki kaynak satırını kaldırmamanızı rica ediyoruz.</p>
+    </section>
+  </div>
+</section>
+
+<section class="section section--sunk section--tight">
+  <div class="container">
+    <div class="cta__inner">
+      <span class="label label--seal">Tarihleri tek tek hesaplamayın</span>
+      <h2 class="display-3" id="tarih-takibi">Yüzlerce ekipmanın kontrol tarihi kendiliğinden takvimde.</h2>
+      <p class="lede">
+        <a href="https://duzlem.io/periyodik-kontrol-yazilimi">Periyodik kontrol yazılımında</a> yaklaşan kontroller ve
+        dolan kalibrasyonlar takvimde önden görünür.
+      </p>
+      <div class="cta__actions">
+        <a class="btn btn--ink" href="https://duzlem.io/demo">Ücretsiz demo alın</a>
+        <a class="btn btn--ghost" href="https://duzlem.io/mevzuat/periyodik-kontrol-periyot-tablosu">Periyot tablosu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <div class="container"><p class="sayfa-tarih mono sayfa-tarih--alt">Son güncelleme: <time datetime="2026-11-09">9 Kasım 2026</time></p></div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+
+      <div class="footer__col">
+        <a class="brand" href="https://duzlem.io" style="margin-bottom:16px">
+          <img class="brand__logo"
+               src="https://duzlem.io/assets/img/logo-yatay.png"
+               srcset="https://duzlem.io/assets/img/logo-yatay.png 1x, https://duzlem.io/assets/img/logo-yatay@2x.png 2x"
+               width="145" height="28" alt="Düzlem" loading="lazy" decoding="async">
+        </a>
+        <p class="muted" style="font-size:.9375rem; max-width:34ch; margin-bottom:20px">
+          Periyodik kontrol ve muayene kuruluşları için rapor, saha ve denetim yönetim sistemi.
+        </p>
+        <ul style="display:grid; gap:8px; font-size:.9375rem">
+          <li><a href="/cdn-cgi/l/email-protection#6d0c090004032d091817010800430402"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-eposta"/></svg><span class="__cf_email__" data-cfemail="f091949d999eb094858a9c959dde999f">[email&#160;protected]</span></a></li>
+                    
+                                  <li><a href="https://www.linkedin.com/company/duzlem-yazilim/" rel="me noopener" target="_blank">LinkedIn · Düzlem</a></li>
+                  </ul>
+        <address style="margin-top:14px; font-size:.875rem; font-style:normal; color:var(--muted); max-width:30ch">
+          Hacıhalil, 1207. Sk. No:1, 41400 Gebze/Kocaeli
+        </address>
+      </div>
+
+              <div class="footer__col">
+          <h3>Yazılım</h3>
+          <ul>
+                          <li><a href="https://duzlem.io/periyodik-kontrol-yazilimi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-yazilim"/></svg>Periyodik kontrol yazılımı</a></li>
+                          <li><a href="https://duzlem.io/kalibrasyon-yazilimi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-belge"/></svg>Kalibrasyon yazılımı</a></li>
+                          <li><a href="https://duzlem.io/ornek-raporlar"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-rapor"/></svg>Örnek raporlar</a></li>
+                          <li><a href="https://duzlem.io/fiyatlandirma"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-paket"/></svg>Fiyatlar ve paketler</a></li>
+                          <li><a href="https://duzlem.io/demo"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-demo"/></svg>Ücretsiz demo</a></li>
+                      </ul>
+        </div>
+              <div class="footer__col">
+          <h3>Formlar ve rehberler</h3>
+          <ul>
+                          <li><a href="https://duzlem.io/sablonlar"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-sablon"/></svg>Periyodik kontrol formları</a></li>
+                          <li><a href="https://duzlem.io/sablonlar/a-z"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Form A-Z dizini</a></li>
+                          <li><a href="https://duzlem.io/periyodik-kontrol"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Periyodik kontrol ekipmanları</a></li>
+                          <li><a href="https://duzlem.io/kalibrasyon"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-belge"/></svg>Kalibrasyon cihazları</a></li>
+                          <li><a href="https://duzlem.io/mevzuat"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-mevzuat"/></svg>Mevzuat rehberi</a></li>
+                      </ul>
+        </div>
+              <div class="footer__col">
+          <h3>Yardım</h3>
+          <ul>
+                          <li><a href="https://duzlem.io/sss"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-sss"/></svg>Sık sorulan sorular</a></li>
+                          <li><a href="https://duzlem.io/sozluk"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Terimler sözlüğü</a></li>
+                          <li><a href="https://duzlem.io/periyodik-kontrol-hesaplama"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Kontrol tarihi hesapla</a></li>
+                          <li><a href="https://duzlem.io/periyodik-kontrol-takip-cizelgesi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Takip çizelgesi (Excel)</a></li>
+                          <li><a href="https://duzlem.io/kalibrasyon-takip-cizelgesi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Kalibrasyon çizelgesi (Excel)</a></li>
+                          <li><a href="https://duzlem.io/dogrula"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-dogrula"/></svg>Rapor doğrula</a></li>
+                          <li><a href="https://duzlem.io/ara"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-liste"/></svg>Ara</a></li>
+                          <li><a href="https://duzlem.io/hakkimizda"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kurum"/></svg>Hakkımızda</a></li>
+                      </ul>
+        </div>
+              <div class="footer__col">
+          <h3>Yasal</h3>
+          <ul>
+                          <li><a href="https://duzlem.io/kvkk"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>KVKK</a></li>
+                          <li><a href="https://duzlem.io/gizlilik"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Gizlilik politikası</a></li>
+                          <li><a href="https://duzlem.io/cerez-politikasi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Çerez politikası</a></li>
+                          <li><a href="https://duzlem.io/kullanim-kosullari"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Kullanım koşulları</a></li>
+                          <li><a href="https://duzlem.io/bilgi-guvenligi"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Bilgi güvenliği</a></li>
+                          <li><a href="https://duzlem.io/kunye"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Künye</a></li>
+                          <li><a href="https://duzlem.io/gorsel-kullanim"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Görsel kullanım</a></li>
+                          <li><a href="https://duzlem.io/yayin-ilkeleri"><svg class="ikon" aria-hidden="true" focusable="false"><use href="#i-kilit"/></svg>Yayın ilkeleri</a></li>
+                      </ul>
+        </div>
+      
+    </div>
+
+    <div class="footer__bottom">
+      <span>&copy; 2026 Düzlem Yazılım · Tüm hakları saklıdır.
+        
+        <br><small style="color:var(--faint)">Düzlem bir yazılım işletmesidir; periyodik kontrol, muayene veya kalibrasyon hizmeti vermez. Raporların içeriği ve geçerliliği düzenleyen kuruluşun sorumluluğundadır.</small></span>
+      <span class="mono" style="font-size:var(--t-2xs); letter-spacing:.14em; text-transform:uppercase; color:var(--faint)">
+        duzlem.io
+      </span>
+    </div>
+  </div>
+</footer>
+
+
+
+
+
+
+  <div class="alt-cubuk" data-alt-cubuk data-nosnippet hidden>
+  <p class="alt-cubuk__metin">
+    <strong>Ücretsiz demo · 30 dakika</strong>
+    <span>Word/Excel formlarınız ücretsiz aktarılır.</span>
+  </p>
+  <a class="btn btn--ink alt-cubuk__dugme" href="https://duzlem.io/demo">Ücretsiz demo alın</a>
+  
+  <button class="alt-cubuk__x" type="button" data-alt-cubuk-kapat aria-label="Çubuğu kapat">
+    <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M4 4l8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+    </svg>
+  </button>
+</div>
+
+
+<aside class="cerez-bilgi cerez-bilgi--onay" data-cerez-bilgi data-cerez-onay
+       data-ads="AW-18506839073" data-gtm="GTM-K3S4626D"
+       hidden data-nosnippet aria-label="Çerez tercihi">
+  
+  
+  <div class="cerez-bilgi__metin">
+    <strong class="cerez-bilgi__baslik">Çerez Kullanımı <span aria-hidden="true">🍪</span></strong>
+    <p>
+      Gerekli çerezlerin yanında, izin verirseniz reklamlarımızın performansını ölçmek için
+      Google çerezlerini kullanıyoruz. <a href="https://duzlem.io/cerez-politikasi">Çerez Politikası</a>
+    </p>
+  </div>
+  <div class="cerez-bilgi__dugmeler">
+    <button class="btn btn--ghost btn--sm" type="button" data-cerez-red>Reddet</button>
+    <button class="btn btn--ghost btn--sm" type="button" data-cerez-ayarlar>Tercihleri Yönet</button>
+    <button class="btn btn--ghost btn--sm cerez-kabul" type="button" data-cerez-kabul>Tüm Çerezleri Kabul Et</button>
+  </div>
+</aside>
+
+<dialog class="cerez-pencere" data-cerez-pencere aria-labelledby="cerez-pencere-baslik" data-nosnippet>
+  <form method="dialog" class="cerez-pencere__ic">
+    <div class="cerez-pencere__ust">
+      <h2 class="cerez-pencere__baslik" id="cerez-pencere-baslik">Çerez tercihleri</h2>
+      <button class="cerez-pencere__kapat" type="button" data-cerez-pencere-kapat aria-label="Kapat">
+        <svg viewBox="0 0 16 16" width="18" height="18" fill="none" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <p class="cerez-pencere__giris">
+      Hangi çerezlere izin verdiğinizi buradan seçebilirsiniz. Zorunlu olmayanlar siz açmadıkça kapalıdır;
+      tercihinizi istediğiniz zaman değiştirebilirsiniz.
+      <a href="https://duzlem.io/cerez-politikasi">Çerez Politikası</a>
+    </p>
+
+    <div class="cerez-pencere__satirlar">
+      <details class="cerez-satir">
+        <summary class="cerez-satir__ozet">
+          <span class="cerez-satir__ad">Zorunlu çerezler</span>
+          <span class="cerez-satir__durum">Her zaman açık</span>
+          <input class="cerez-anahtar" type="checkbox" role="switch" checked disabled aria-label="Zorunlu çerezler her zaman açık">
+        </summary>
+        <p class="cerez-satir__aciklama">
+          Sitenin ve demo formunun güvenle çalışması için gerekir (oturum ve sahtecilik koruması).
+          Sizi tanımlamaz, reklam için kullanılmaz; kapatılamaz.
+        </p>
+      </details>
+
+      
+      <details class="cerez-satir">
+        <summary class="cerez-satir__ozet">
+          <span class="cerez-satir__ad">Reklam ve ölçüm çerezleri</span>
+          <span class="cerez-satir__durum" data-cerez-durum="reklam">Kapalı</span>
+          <input class="cerez-anahtar" type="checkbox" role="switch" data-cerez-kategori="reklam" aria-label="Reklam ve ölçüm çerezleri">
+        </summary>
+        <p class="cerez-satir__aciklama">
+          Google Ads ve Google Tag Manager ile reklamlarımızdan gelen ziyaretlerin demo talebine dönüşüp
+          dönüşmediğini ölçer. Sağlayıcı: Google (yurt dışı). Açmazsanız hiçbir Google betiği yüklenmez.
+        </p>
+      </details>
+    </div>
+
+    <div class="cerez-pencere__alt">
+      <button class="btn btn--ghost" type="button" data-cerez-hepsi-red>Tümünü reddet</button>
+      <button class="btn btn--ghost" type="button" data-cerez-kaydet>Seçimi kaydet</button>
+      <button class="btn btn--ghost cerez-kabul" type="button" data-cerez-hepsi-kabul>Tümünü kabul et</button>
+    </div>
+  </form>
+</dialog>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://duzlem.io/assets/js/duzlem.min.v1796374422.js" defer></script>
+
+
+<script type="speculationrules">
+{
+  "prefetch": [{
+    "where": { "and": [
+      { "href_matches": "/*" },
+      { "not": { "href_matches": "/demo*" } },
+      { "not": { "href_matches": "/dogrula*" } },
+      { "not": { "href_matches": "/*.xml" } },
+      { "not": { "href_matches": "/*.txt" } }
+    ]},
+    "eagerness": "moderate"
+  }]
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18506839073"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-18506839073');
+</script>
+<noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-K3S4626D"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-K3S4626D');</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"5fd92f914e844798942aa032335f0139","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

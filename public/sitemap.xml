@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://duzlem.io/sitemap-sayfalar.xml</loc>
+    <lastmod>2026-12-04</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://duzlem.io/sitemap-sablonlar.xml</loc>
+    <lastmod>2026-10-22</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://duzlem.io/sitemap-mevzuat.xml</loc>
+    <lastmod>2026-12-04</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://duzlem.io/sitemap-kalibrasyon.xml</loc>
+    <lastmod>2026-11-15</lastmod>
+  </sitemap>
+</sitemapindex>

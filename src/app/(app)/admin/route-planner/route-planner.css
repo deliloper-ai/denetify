@@ -1,0 +1,39 @@
+/* Orijinal screens.css: yol planlayıcı (rp-*) */
+.rp-pin{cursor:pointer;justify-content:center;align-items:center;width:30px;height:30px;display:flex}
+.rp-pin__body{width:28px;height:28px;font:700 13px/1 var(--font-sans,system-ui);color:#fff;background:linear-gradient(160deg,#60a5fa 0%,#2563eb 65%);border:2px solid #fff;border-radius:50%;justify-content:center;align-items:center;transition:background-color .14s,box-shadow .14s;display:flex;box-shadow:0 2px 6px #0f172a59}
+.rp-pin:hover .rp-pin__body{box-shadow:0 0 0 3px #2563eb4d,0 2px 8px #0f172a66}
+.rp-pin--son .rp-pin__body{background:linear-gradient(160deg,#34d399 0%,#059669 65%)}
+.rp-pin--secili .rp-pin__body{background:linear-gradient(160deg,#fbbf24 0%,#f59e0b 65%);width:34px;height:34px;font-size:14px;box-shadow:0 0 0 4px #f59e0b59,0 3px 10px #0f172a66}
+.rp-uzak .rp-pin__body{border-width:1.5px;width:20px;height:20px;font-size:10px}
+.rp-uzak .rp-pin--secili .rp-pin__body{width:26px;height:26px;font-size:12px}
+.rp-baslangic{width:18px;height:18px;position:relative}
+.rp-baslangic__nokta{background:#2563eb;border:3px solid #fff;border-radius:50%;position:absolute;top:0;bottom:0;left:0;right:0;box-shadow:0 0 6px #0f172a73}
+.rp-baslangic__nabiz{background:#2563eb73;border-radius:50%;animation:2.4s ease-out infinite rp-nabiz;position:absolute;top:0;bottom:0;left:0;right:0}
+.rp-rota-kilif,.rp-rota-govde{stroke-linecap:round;stroke-linejoin:round}
+.rp-rota-akis{stroke-linecap:round;stroke-dasharray:1 14;animation:1.6s linear infinite rp-akis}
+.rp-hareket .rp-rota-akis,.rp-hareket .rp-baslangic__nabiz{animation-play-state:paused}
+.rp-rota-kus{stroke-dasharray:6 8;stroke-linecap:round}
+@media (prefers-reduced-motion:reduce){.rp-rota-akis,.rp-baslangic__nabiz,.rp-hesap__ikon{animation:none}.rp-rota-akis{opacity:0}.rp-hesap__cubuk>span{width:100%;animation:none}}
+.rp-ozet{z-index:500;font:500 12px/1.2 var(--font-sans,system-ui);color:#0f172a;pointer-events:none;background:#fffffff2;border:1px solid #0f172a14;border-radius:12px;gap:14px;padding:8px 14px;display:flex;position:absolute;top:12px;left:12px;box-shadow:0 4px 16px #0f172a29}
+.dark .rp-ozet{color:#e5e7eb;background:#111827f2;border-color:#ffffff14}
+.rp-ozet__deger{letter-spacing:-.01em;font-size:15px;font-weight:700;display:block}
+.rp-ozet__etiket{opacity:.65;text-transform:uppercase;letter-spacing:.04em;font-size:10px}
+.rp-hesap{z-index:500;pointer-events:none;background:#fffffff5;border:1px solid #0f172a14;border-radius:12px;align-items:center;gap:10px;max-width:calc(100% - 24px);padding:9px 16px 9px 12px;display:flex;position:absolute;bottom:16px;left:50%;transform:translate(-50%);box-shadow:0 6px 20px #0f172a2e}
+.dark .rp-hesap{background:#111827f5;border-color:#ffffff14}
+.rp-hesap__ikon{color:#fff;background:#2563eb;border-radius:9px;flex-shrink:0;justify-content:center;align-items:center;width:30px;height:30px;animation:1.6s ease-in-out infinite rp-hesap-nefes;display:flex}
+.rp-hesap__govde{flex-direction:column;gap:5px;min-width:150px;display:flex}
+.rp-hesap__baslik{font:600 12px/1 var(--font-sans,system-ui);color:#0f172a;letter-spacing:-.01em}
+.dark .rp-hesap__baslik{color:#e5e7eb}
+.rp-hesap__cubuk{background:#2563eb29;border-radius:999px;height:3px;display:block;overflow:hidden}
+.rp-hesap__cubuk>span{background:linear-gradient(90deg,#60a5fa,#2563eb);border-radius:999px;width:40%;height:100%;animation:1.1s cubic-bezier(.65,0,.35,1) infinite rp-hesap-kay;display:block}
+.rp-arac-cubugu{z-index:500;flex-direction:column;gap:6px;display:flex;position:absolute;top:12px;right:12px}
+.rp-arac{color:#334155;cursor:pointer;background:#ffffffeb;border:none;border-radius:9px;justify-content:center;align-items:center;width:34px;height:34px;transition:background-color .12s,color .12s,transform .12s;display:flex;box-shadow:0 2px 8px #0f172a2e}
+.rp-arac:hover{color:#fff;background:#2563eb;transform:translateY(-1px)}
+.dark .rp-arac{color:#cbd5e1;background:#1f2937eb}
+.rp-harita-kap{position:relative}
+.rp-liste-satiri{transition:background-color .12s,box-shadow .12s}
+.rp-liste-satiri--vurgu{box-shadow:inset 3px 0 #f59e0b}
+@keyframes rp-nabiz{0%{opacity:.55;transform:scale(1)}70%{opacity:0;transform:scale(3.2)}to{opacity:0;transform:scale(3.2)}}
+@keyframes rp-akis{to{stroke-dashoffset:-15px}}
+@keyframes rp-hesap-nefes{0%,to{box-shadow:0 0 #2563eb73}50%{box-shadow:0 0 0 7px #2563eb00}}
+@keyframes rp-hesap-kay{0%{transform:translate(-100%)}to{transform:translate(260%)}}

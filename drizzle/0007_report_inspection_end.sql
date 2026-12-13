@@ -1,0 +1,1 @@
+ALTER TABLE "reports" ADD COLUMN "inspection_end_at" timestamp with time zone;

@@ -1,0 +1,1 @@
+DROP TABLE "isg_equipment_departments" CASCADE;

@@ -1,0 +1,6 @@
+/* Orijinal screens.css / app.css: izin ekranı */
+.lh-act{align-items:center;min-height:2rem;display:inline-flex}
+@media (max-width:767px){.lh-act{justify-content:center;min-width:2.75rem;min-height:2.75rem}}
+@media (max-width:1023px){.lh-modal input:not([type=checkbox]):not([type=radio]):not([type=file]),.lh-modal select,.lh-modal textarea{font-size:16px}}
+.scrollbar-hide{scrollbar-width:none;-ms-overflow-style:none}
+.scrollbar-hide::-webkit-scrollbar{width:0;height:0;display:none}

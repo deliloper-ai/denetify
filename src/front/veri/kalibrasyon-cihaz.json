@@ -1,0 +1,19 @@
+{
+ "anemometre": "Anemometre",
+ "dinamometre": "Dinamometre",
+ "gaz-olcum-cihazi": "Gaz Ölçüm Cihazı",
+ "izolasyon-direnci-olcum-cihazi": "İzolasyon Direnci Ölçüm Cihazı",
+ "kumpas": "Kumpas",
+ "lux-metre": "Lüksmetre",
+ "manometre": "Manometre",
+ "mikrometre": "Mikrometre",
+ "pens-ampermetre": "Pens Ampermetre",
+ "ses-seviyesi-olcer": "Ses Seviyesi Ölçer",
+ "takometre": "Takometre",
+ "tarti-aleti": "Tartı Aleti",
+ "termal-kamera": "Termal Kamera",
+ "termometre": "Termometre",
+ "topraklama-olcum-cihazi": "Topraklama Ölçüm Cihazı",
+ "tork-anahtari": "Tork Anahtarı",
+ "diger": "Diğer (tanıma yazın)"
+}

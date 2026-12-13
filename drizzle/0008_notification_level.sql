@@ -1,0 +1,1 @@
+ALTER TABLE "notifications" ADD COLUMN "level" varchar(16) DEFAULT 'info' NOT NULL;

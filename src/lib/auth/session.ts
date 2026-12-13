@@ -20,6 +20,9 @@ export async function requestMeta() {
   };
 }
 
+/** Üretimde çerez yalnız HTTPS ile gider; HTTP yayında (ör. geçici traefik.me adresi) COOKIE_SECURE=0 verilir. */
+export const SECURE_COOKIE = process.env.NODE_ENV === "production" && process.env.COOKIE_SECURE !== "0";
+
 export async function createSession(userId: number, tenantId: number, opts: { twoFactorPassed?: boolean; impersonatorId?: number; ttlMs?: number } = {}) {
   const token = randomBytes(32).toString("base64url");
   const { ip, userAgent } = await requestMeta();
@@ -30,7 +33,7 @@ export async function createSession(userId: number, tenantId: number, opts: { tw
     impersonatorId: opts.impersonatorId,
   });
   (await cookies()).set(COOKIE, token, {
-    httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production",
+    httpOnly: true, sameSite: "lax", secure: SECURE_COOKIE,
     path: "/", expires: expiresAt,
   });
 }
@@ -157,7 +160,7 @@ export async function geciciOturumBul(token: string) {
 export async function geciciOturumTamamla(token: string) {
   const expiresAt = new Date(Date.now() + TTL_DAYS * 86400_000);
   await db.update(schema.sessions).set({ twoFactorPassed: true, expiresAt }).where(eq(schema.sessions.id, hashToken(token)));
-  (await cookies()).set(COOKIE, token, { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", expires: expiresAt });
+  (await cookies()).set(COOKIE, token, { httpOnly: true, sameSite: "lax", secure: SECURE_COOKIE, path: "/", expires: expiresAt });
 }
 export async function geciciOturumSil(token: string) {
   await db.delete(schema.sessions).where(eq(schema.sessions.id, hashToken(token)));
